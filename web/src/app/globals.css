@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-ivory: #f4f0e8;
+  --color-ivory-soft: #ede7da;
+  --color-ink: #15130f;
+  --color-ink-soft: #2a2621;
+  --color-copper: #b07848;
+  --color-copper-soft: #c9956a;
+  --color-aqua: #7fb0a7;
+  --color-aqua-soft: #a6cac4;
+  --color-mist: #d8d2c3;
+
+  --color-background: var(--color-ivory);
+  --color-foreground: var(--color-ink);
+  --color-card: var(--color-ivory);
+  --color-card-foreground: var(--color-ink);
+  --color-primary: var(--color-ink);
+  --color-primary-foreground: var(--color-ivory);
+  --color-secondary: var(--color-mist);
+  --color-secondary-foreground: var(--color-ink);
+  --color-muted: var(--color-mist);
+  --color-muted-foreground: #5c564b;
+  --color-accent: var(--color-copper);
+  --color-accent-foreground: var(--color-ivory);
+  --color-border: rgba(21, 19, 15, 0.12);
+  --color-input: rgba(21, 19, 15, 0.12);
+  --color-ring: var(--color-copper);
+
+  --font-sans: var(--font-sans-loaded), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display-loaded), "Cormorant Garamond", ui-serif, Georgia, serif;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 2rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background-color: var(--color-copper);
+    color: var(--color-ivory);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.015em;
+  }
+  .hairline {
+    border-top: 1px solid var(--color-border);
+  }
+}

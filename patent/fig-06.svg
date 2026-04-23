@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1280" font-family="Arial, Helvetica, sans-serif">
+  <rect width="900" height="1280" fill="#ffffff"/>
+
+  <g fill="none" stroke="#0a0a0a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+
+    <path d="M 232 90 L 232 1020 L 198 1020 L 198 1055 L 232 1055 L 232 1175"/>
+
+    <path d="M 378 320
+             L 378 272
+             L 412 272
+             L 412 918
+             C 412 955 428 972 460 972
+             L 592 972
+             C 624 972 640 955 640 918
+             L 640 272
+             L 674 272
+             L 674 320"/>
+
+    <rect x="412" y="428" width="22" height="58"/>
+    <rect x="618" y="428" width="22" height="58"/>
+
+    <g stroke-width="1.6">
+      <path d="M 434 448 L 495 512"/>
+      <path d="M 434 458 L 512 524"/>
+      <path d="M 434 470 L 528 518"/>
+      <path d="M 618 448 L 557 512"/>
+      <path d="M 618 458 L 540 524"/>
+      <path d="M 618 470 L 524 518"/>
+    </g>
+
+    <g stroke-width="2.4">
+      <path d="M 498 110 C 500 230 496 340 494 420"/>
+      <path d="M 562 140 C 558 260 556 360 556 440"/>
+      <path d="M 494 420 Q 488 460 482 500"/>
+      <path d="M 556 440 Q 564 475 570 510"/>
+      <path d="M 482 500 Q 476 530 474 565 Q 475 585 485 590 Q 495 585 496 565 L 499 510"/>
+      <path d="M 509 512 Q 507 555 506 598 Q 507 618 517 622 Q 528 618 528 595 L 527 513"/>
+      <path d="M 538 513 Q 537 560 538 612 Q 540 634 551 634 Q 562 628 560 608 L 559 513"/>
+      <path d="M 570 510 Q 573 550 576 585 Q 578 602 586 604 Q 594 598 592 578 L 587 515"/>
+    </g>
+
+    <g stroke-width="1.2" fill="#0a0a0a">
+      <line x1="250" y1="385" x2="300" y2="388"/>
+      <circle cx="250" cy="385" r="2.2" stroke="none"/>
+      <line x1="394" y1="293" x2="332" y2="315"/>
+      <circle cx="394" cy="293" r="2.2" stroke="none"/>
+      <line x1="656" y1="293" x2="720" y2="315"/>
+      <circle cx="656" cy="293" r="2.2" stroke="none"/>
+      <line x1="414" y1="432" x2="340" y2="430"/>
+      <circle cx="414" cy="432" r="2.2" stroke="none"/>
+      <line x1="430" y1="458" x2="340" y2="468"/>
+      <circle cx="430" cy="458" r="2.2" stroke="none"/>
+      <path d="M 468 505 Q 400 498 340 502" fill="none"/>
+      <polygon points="340,502 350,497 350,507" stroke="none"/>
+      <line x1="414" y1="485" x2="340" y2="540"/>
+      <circle cx="414" cy="485" r="2.2" stroke="none"/>
+      <line x1="638" y1="432" x2="720" y2="430"/>
+      <circle cx="638" cy="432" r="2.2" stroke="none"/>
+      <line x1="620" y1="458" x2="720" y2="468"/>
+      <circle cx="620" cy="458" r="2.2" stroke="none"/>
+      <line x1="638" y1="485" x2="720" y2="540"/>
+      <circle cx="638" cy="485" r="2.2" stroke="none"/>
+      <path d="M 746 345 Q 794 405 740 478" fill="none"/>
+      <polygon points="740,478 735,464 750,468" stroke="none"/>
+      <line x1="412" y1="700" x2="340" y2="735"/>
+      <circle cx="412" cy="700" r="2.2" stroke="none"/>
+      <line x1="640" y1="700" x2="720" y2="735"/>
+      <circle cx="640" cy="700" r="2.2" stroke="none"/>
+      <line x1="612" y1="958" x2="720" y2="962"/>
+      <circle cx="612" cy="958" r="2.2" stroke="none"/>
+      <line x1="232" y1="1000" x2="170" y2="990"/>
+      <circle cx="232" cy="1000" r="2.2" stroke="none"/>
+      <line x1="215" y1="1038" x2="150" y2="1080"/>
+      <circle cx="215" cy="1038" r="2.2" stroke="none"/>
+    </g>
+
+    <g stroke="none" fill="#0a0a0a" font-size="24">
+      <text x="308" y="395">100</text>
+      <text x="286" y="320">430</text>
+      <text x="724" y="320">430</text>
+      <text x="294" y="436">325</text>
+      <text x="294" y="474">300</text>
+      <text x="294" y="508">200</text>
+      <text x="294" y="548">330</text>
+      <text x="724" y="436">325</text>
+      <text x="724" y="474">300</text>
+      <text x="724" y="548">330</text>
+      <text x="754" y="340">910</text>
+      <text x="294" y="743">930</text>
+      <text x="724" y="743">920</text>
+      <text x="724" y="968">950</text>
+      <text x="128" y="996">260</text>
+      <text x="108" y="1088">965</text>
+      <text x="436" y="1230" font-size="34">Fig. 6</text>
+    </g>
+
+  </g>
+</svg>
