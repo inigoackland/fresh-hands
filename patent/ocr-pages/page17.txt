@@ -1,0 +1,146 @@
+US 2024/0026663 Al
+
+situated which would otherwise be an ideal place for infor-
+mation relating to handwashing to be located.
+
+[0016] By their very presence, whether manually operated
+or sensor activated, faucets pose an added cross-contamina-
+tion risk during hand washing (whether through accidental
+or intentional hand contact). This is particularly pertinent
+during the hand water application stages when the faucet is
+turned on or off and when hands are placed beneath the
+faucet to catch the falling water, due to the relatively close
+proximity of a user’s hands to the faucet. Furthermore, given
+that water is released by a faucet from above the sink, and
+users often move their hands above the basin to receive the
+water or rub the soap in, surfaces near to the faucet,
+including the surface the faucet is mounted upon, are at high
+risk of contamination, whether from direct user contact, or
+from the dripping or spraying of waste water from the user’s
+hands. If a person is looking at information located in front
+of them whilst washing their hands, they have a much higher
+chance of making accidental physical contact with the
+faucet, creating a cross-contamination risk.
+
+[0017] When water is released from a faucet located below
+auser’s eye level their hands will be partially obscured from
+view by that faucet whenever the hands are placed beneath
+it to catch the falling fluid, increasing the likelihood of
+unintentionally touching the faucet. The risk of cross-con-
+tamination posed by inadvertent contact with a faucet is
+particularly pronounced for those who are visually impaired
+or have other disabilities such as movement disorders.
+[0018] The same problem and contamination risk arises
+when activating soap release, whether from a faucet or a
+soap dispenser. Given that most soap dispensers contain a
+fairly limited volume of soap, these frequently run out; when
+soap release is meant to be activated by an IR proximity
+sensor, but the soap dispenser fails to dispense any soap, it
+is a natural instinct for many users to place their dominant
+hand progressively closer to the soap outlet (which is located
+above their hands, but beneath their eye level) increasing the
+risk of direct physical contact with the soap outlet, and
+subsequent cross-contamination.
+
+[0019] Since hands need to navigate beneath the correct
+outlet point in order to receive the water or soap, the
+consequent hand movements required to fulfil effective hand
+washing in the correct sequence creates a fractured hand
+washing process, and encourages stages to be missed out.
+The further a hand needs to travel between different outlets,
+the greater the disruption and the more likely a user is to skip
+parts of the hand washing process. If the outlets are sensor
+activated and closely located, the more likely it is for the
+wrong outlet to be activated and the greater the scope for
+user uncertainty (particularly if any direct view of the outlet
+is obscured from the user by the faucet).
+
+[0020] Due to the relatively narrow diameter of water flow
+from a faucet, poor hand positioning or subtle hand move-
+ments can result in the water released bypassing the hands
+and making insufficient contact with the hands. Conversely,
+if a faucet’s water stream were wider than that of the hand
+it would invariably result in a lot of water being wasted
+unnecessarily. Water, as with soap, is often wasted by
+dripping or falling between the gaps in the fingers, is
+released onto one side of the hand, and the spreading of the
+water or soap for full hand coverage is dependent on the
+user, which takes time and willingness.
+
+[0021] Most faucets release water close to the rear of the
+sink and sinks are relatively shallow, meaning user’s hands
+
+Jan, 25, 2024
+
+are often naturally in close proximity to a sink’s rear wall,
+the faucet outlet and the base of the sink when receiving
+water, posing a contamination risk from multiple surfaces.
+[0022] Three major problems with the use of a sink and
+faucet for hand washing (regardless of whether automatic
+sensors are used), are (i) ineflicient hand washing including
+both the sequence of the wash, and the quality of the wash
+performed, (ii) water and soap waste, and (iii) high risks of
+cross contamination.
+
+[0023] There have been a few attempts to provide auto-
+mated hand washing devices, but these have shown limita-
+tions, notably relying on the inclusion of antimicrobials, the
+inability to comply with the CDC guidelines for effective
+hand washing (including with respect to the hand rubbing
+stage), the use of fluid that has recurrent contact between the
+hands and the container, the inability to sufficiently rinse off
+chemicals or heavy debris (which is of particular signifi-
+cance with food handlers, healthcare workers or those work-
+ing on the land), a contamination risk associated with the
+narrow diameter of the separate hand cavities into which the
+hands are placed, resource inefficiencies, and the lack of
+ability to modify a wash according to an individual’s needs
+without disrupting a hand wash process that is underway.
+[0024] ‘Automatic handwashing devices’, in the current
+specification refers to automated devices within which the
+user can place their hands to undergo a pre-determined
+complete hand hygiene process (from within the device) as
+opposed to a simple activation of an IR proximity sensor
+beneath a faucet or dispenser that automatically dispenses a
+solution when activated.
+
+[0025] Automated hand cleaning devices rely on antimi-
+crobial sanitisers or solutions to kill bacteria, and are typified
+by single-hand cavities where hands are unable to be rubbed
+together to dislodge pathogens and be rinsed away.
+
+[0026] Overuse of antimicrobials poses the potential risk
+of microbial resistance emerging. With regards to hand
+sanitisers, organisms particularly sensitive to becoming
+resistant to antimicrobials are gram negative bacteria such as
+E. coli, and mycobacteria which can lead to gastro-intestinal
+infections such as diarrhoea and tuberculosis. These bacteria
+could pose serious health problems if the resistant bacteria
+become prevalent in the community.
+
+[0027] By contrast plain soap poses no such risk. Accord-
+ingly plain soap and water are recommended by all leading
+health organisations globally for hand washing use in the
+general population. The FDA and CDC both advocate
+against the general use of antimicrobial soap because ‘stud-
+ies have shown that using antibacterial soap may contribute
+to antibiotic resistance’ (https://www.cdc.gov/handwashing/
+faqs.html).
+
+[0028] According to the FDA “There is currently no
+evidence that consumer antiseptic wash products (also
+known as antibacterial soaps) are any more effective at
+preventing illness than washing with plain soap and water.
+In fact, some data suggests that antibacterial ingredients
+could do more harm than good in the long-term... . ”
+(https://www.fda.gov/drugs/information-drug-class/qa-con-
+sumers-hand-sanitizers-and-covid-19)
+
+[0029] Whilst automatic hand hygiene devices are known,
+these suffer several drawbacks which limit their widespread
+use.
+
+[0030] Due to the use of single-hand cavities for each
+hand, the hands in automated hand hygiene devices are
+unable to be rubbed together within the device to dislodge
+

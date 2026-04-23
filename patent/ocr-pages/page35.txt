@@ -1,0 +1,29 @@
+US 2024/0026663 Al Jan, 25, 2024
+20
+
+12. A smart handwashing device of claim 11 wherein the
+slots’ targeted application of spray is directed to both sides
+of both hands simultaneously.
+
+13. A smart handwashing device of claim 1 wherein the
+sensors include a microphone and/or camera capable of
+determining a user’s mouth movements, and the CPU can
+parse and distinguish a user’s voice commands to determine,
+alter or modify a particular wash process in response to a
+user’s spoken words.
+
+14. Asmart handwashing device of claim 13 wherein the
+CPU can match the user’s voice tone/level to identify that
+same user that initiated sequence is commanding the device
+when further communication is made.
+
+15. A smart handwashing device of claim 13 or 14
+wherein a microphone relays a user’s spoken communica-
+tion to a CPU, which can parse the words spoken, and on the
+basis of the words spoken by the user determine whether a
+specific wash process should be activated, even when a user
+has not specifically stated the wash process they need, and
+initiate the determined wash process accordingly.
+
+ee kk
+

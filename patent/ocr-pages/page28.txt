@@ -1,0 +1,145 @@
+US 2024/0026663 Al
+
+on Automation Science and Engineering (CASE), Taipei,
+2014, pp. 1038-1043, doi: 10.1109/CoASE.2014.6899454.
+The resulting algorithm is then uploaded and implemented
+to the CPU of the handwashing device 101.
+
+[0226] Artificial intelligence or other automated reasoning
+and logic could be incorporated in the handwashing device
+101 in order to model, store, analyse and predict information
+based upon data the device ascertains from various users and
+the device’s memory store in order to learn from a broad
+base of user habits and their preferred washing settings and
+choices without requiring direct knowledge of each specific
+user’s needs or their direct active input, and with this learned
+behaviour responding automatically over time to user pref-
+erence.
+
+[0227] Display Screen Aspects
+
+[0228] As discussed herein, the computer vision sensor
+unit 110 can be used to determine a user’s interaction with
+the display screen, allowing the user to interact with the
+display screen 100 in a touch-free manner, in order to
+extract, analyse and understand the user’s touchless com-
+mands and respond in real time to that.
+
+[0229] In this way the display screen 100 can not only be
+used to control the type of hand wash desired by the user,
+according to their specific touch-free selection, but can also
+further enhance the hand washing experience by providing
+the user with an immersive interactive control over what is
+displayed on the screen 100, providing the hand washing
+process with a gaming like reward, without the detriments of
+gaming. The logic of this is that the user is more likely to
+proactively engage with the hand washing experience and
+for longer. This immersive experience is enhanced by the
+lack of need for a faucet in the space above the cavity.
+[0230] In addition to the touch-free nature of the display
+screen 100, there can be the option for the screen to also be
+capable of responding to user touch. This combination
+enables the user to wash their hands using their preferred
+mode of control, whether initiating this by touch or in a
+touch-free manner—whilst a touch-free approach may be
+more desirable for a typical user for hygiene reasons, the
+ability for maintenance personnel to, for instance, quickly
+access the device (to replace soap or a filter) via typing a
+passcode onto a touch-responsive display screen to grant
+access to it, would likely be preferable.
+
+[0231] In addition to this the display screen 100 has the
+functionality of allowing the user to interact in a touch-free
+manner with content, (selected or even created by the owner
+or maintenance personnel themselves), which can be
+remotely uploaded to it. This may be in the form of videos,
+text, images, and advertisements or any combination of
+these. To enhance the user experience and ease of control
+there is the option for incorporating a speaker and micro-
+phone into the device, and these could conveniently be
+located around the display screen 100.
+
+[0232] There is an option of having a smart interactive
+touch-free mirror 105 (shown in FIG. 8) as an alternative to
+the standard touch-free display screen 100, which can oper-
+ate in the same manner as the standard touch-free display
+screen, with the added benefits that accompany having a
+mirror. These benefits are not only associated with the ability
+of an individual to use a mirror whilst washing their hands,
+which is something people are often accustomed to doing,
+but also the novelty this would bring to an automated
+touch-free hand washing device in terms of the degree of
+control and customisability exerted by the user. The fact that
+
+Jan, 25, 2024
+
+there is no need for a faucet (to enable effective handwash-
+ing to be achieved) gives even greater visibility and capacity
+for non-touch gesture control to be performed above the
+cavity. The lack of a physical object between the user and the
+mirror makes the mirror more aesthetically pleasing.
+[0233] The small, enclosed and relatively restricting
+single-hand cavities that typify automatic sanitising devices
+that use antimicrobials, and the presence of a faucet that
+protrudes over a sink both pose substantially increased risks
+of a user’s hands accidentally making direct contact with a
+physical surface if the user is looking at information that is
+presented directly in front of where they are standing whilst
+receiving fluid onto their hands. Furthermore, with antimi-
+crobial releasing devices, in order to consistently ensure an
+effective handwash, they would still require an additional
+faucet above their cavity spaces, in particular when dealing
+with heavy debris.
+
+[0234] In addition, it has a psychological and aesthetic
+appeal, particularly since hand washing devices are often
+situated in small rooms without windows, and because
+mirrors have the effect of making a smaller room appear
+more spacious and light.
+
+[0235] The display screen can present information in
+video, image or text format. A touch-free operation of the
+display screen adheres to the logic of reducing the risk of
+contamination and the spread of infections, whilst enabling
+greater scope of functionality and enhancing the device’s
+appeal. In a touch-free mamner, the user can select a number
+of wash options and actively interact with advertisements,
+messages, images and/or videos. The option of incorporating
+a microphone and speaker into the device adds an additional
+layering to communicating with it in a touch-free manner.
+[0236] The display screen 100 can show educational,
+informative, instructive or advertising material with the
+opportunity for the user to actively interact with these
+displayed features without increasing the risk of hand con-
+tamination due to the touch-free control afforded to the user.
+This also adds to the inherent intrigue of the device to
+engage the user, and means that the user is less likely to
+become bored whilst washing their hands, and is more likely
+to engage effectively in the hand washing process.
+
+[0237] There is the ability for this breadth of possible
+information displayed on the device to be remotely updated,
+by wireless means. For example, if new hand washing
+guidelines in the event of a change of medical guidance
+arises, the owner or maintainer of the handwashing device
+(or the building it resides in) can upload specific guidance
+and instructional videos.
+
+[0238] The device’s control unit can also be used to
+analyse and provide remote feedback to the owner or
+maintenance user on the device’s usage and maintenance
+requirements, so that they can be alerted to matters such as
+when soap or a filter might need replacing, or servicing is
+required. This data analysis and feedback can allow for a
+more streamlined running of the machine.
+
+[0239] The display screen 100 may provide a visual dis-
+play on the screen that transforms while the user rubs soap
+off their hands, according to how they are moving their
+hands. This is enabled by the computer vision sensor unit
+110 on the device. Slight variants of hand movement can
+lead to different visual effects, meaning that the hand wash-
+ing experience verges on creating an immersive interactive
+effect that not only engages the user to wash their hands, but
+encourages them to wash their hands for longer in a more
+

@@ -1,0 +1,175 @@
+US 2024/0026663 Al
+
+[0334] wherein the CPU uses the sensed data of the
+hands’ location in real time to determine which slots
+should be activated to release fluid onto the hands,
+
+and/or
+
+[0335] the direction or trajectory of the slots’ fluid
+release,
+
+[0336] such that the trajectory of fluid released makes
+
+contact with the hands based on the location of each
+slot within the cavity in relation to the detected location
+of the hands within the cavity;
+
+[0337] wherein the device is further characterised by the
+CPU directing an automated sequence of targeted water
+and soap release, with the soap and water’s targeted
+application further characterised by the lack of need for
+specific hand placement/location within the cavity to
+receive any of the separately dispensed fluids.
+
+[0338] A006
+
+[0339] the slots’ targeted application of spray being
+
+directed to both sides of both hands simultaneously.
+[0340] A007. A handwashing device comprising
+[0341] A handwashing cavity
+[0342] A dispenser for water and/or cleaning fluids within
+the cavity
+
+[0343] the cavity being elongated and capable of
+accommodating multiple users simultaneously.
+
+[0344] A008. A smart handwashing device comprising:
+
+[0345] a handwashing cavity large enough to allow
+freedom of hand movement and the rubbing of both
+hands together within it;
+
+[0346] a dispenser with nozzles, for distributing water
+and soap, are in communication with a CPU:
+
+[0347] sensors which are capable of determining the
+real time location of the hands within the cavity, a
+display screen for presenting information to a user,
+
+[0348] wherein the CPU uses the sensed data of the
+hands’ location in real time to determine which nozzles
+should be activated to release fluid onto the hands,
+and/or the direction or trajectory of the nozzles’ fluid
+release;
+
+[0349] such that the trajectory of fluid released makes
+contact with the hands based on the location of each
+nozzle within the cavity in relation to the detected
+location of the hands within the cavity;
+
+[0350] wherein the device is further characterised by the
+CPU directing an automated sequence of targeted water
+and soap release, with the soap and water’s targeted
+application further characterised by the lack of need for
+specific hand placement/location within the cavity to
+receive any of the separately dispensed fluids, and with
+the nozzles targeted application of spray being directed
+to both sides of both hands simultaneously;
+
+[0351] the sensors include a microphone and/or camera
+capable of determining a user’s mouth movements, and
+the processors can parse and distinguish a user’s voice
+commands to determine, alter or modify a particular
+wash process in response to a user’s spoken words.
+
+[0352] A009 A smart handwashing device matching user’s
+voice tone/level to identify that same user that initiated
+sequence is commanding device when further communica-
+tion is made.
+
+[0353] A0010 A smart handwashing device wherein a
+microphone relays a user’s spoken communication to a
+CPU, which can parse the words spoken, and on the basis of
+the words spoken by the user determine whether a specific
+
+18
+
+Jan, 25, 2024
+
+wash process should be activated, even when a user has not
+specifically stated the wash process they need, and initiate
+the determined wash process accordingly.
+
+[0354] A0011. A handwashing device comprising
+
+[0355] a handwashing cavity
+
+[0356] a dispenser for water and/or cleaning fluids
+[0357] a display screen
+
+[0358] sensors and processors, capable of determining
+
+different gestures of a user
+[0359] the dispenser being capable of delivering more
+than one wash process, the particular wash process
+being determined by the gestures of the user
+[0360] the data from the sensors being used to generate
+or modify content for display on the display screen.
+[0361] A0012. A handwashing device comprising
+
+[0362] a handwashing cavity
+
+[0363] a dispenser for water and/or cleaning fluids
+[0364] sensors and processors
+
+[0365] the dispenser being capable of delivering more
+
+than one wash process, the processors capable of stor-
+ing use data, and to modify the wash process on the
+basis of stored use data.
+
+[0366] A0013. A handwashing device comprising
+
+[0367] a handwashing cavity
+
+[0368] a dispenser for water and/or cleaning fluids
+[0369] an air purifier
+
+[0370] a display screen
+
+[0371] sensors and processors, capable of determining
+
+the air quality of the handwashing device’s environ-
+ment and actuating the air purified when an air quality
+threshold is passed.
+
+[0372] A0014. A handwashing device comprising
+[0373] a handwashing cavity
+[0374] a dispenser for water and/or cleaning fluids
+[0375] a display screen including a mirrored surface.
+
+[0376] A0015. A handwashing device according to any of
+the above points wherein the sensors and processors are
+capable of determining different gestures of a user
+
+[0377] the dispenser being capable of delivering more
+
+than one wash process, the particular wash process
+being determined by the gestures of the user.
+
+[0378] A0016. A handwashing device according to any of
+the above points wherein the dispenser comprises parallel
+moving cleaning units which traverse at least part of the
+cavity to release liquid soap and water onto the hands.
+[0379] A0017. A handwashing device according to any of
+the above points wherein the sensors are capable of distin-
+guishing the size or contamination of a user’s hands, and the
+processors use this data to deliver a targeted wash process
+and/or to automatically adjust the pressure of the water or
+cleaning fluid applied.
+[0380] A0018. A handwashing device according to any of
+the above points wherein the sensors and processors pro-
+vided in the cavity capable of determining different gestures
+of a user within the cavity and altering the washing process
+in response to particular gestures.
+[0381] A0019. A handwashing device according to any of
+the above points wherein the dispenser is operable to gen-
+erate a water sheet.
+[0382] A0020. A handwashing device to any of the above
+points wherein the cavity being elongated and capable of
+accommodating multiple users simultaneously.
+[0383] A0021. A handwashing device according to any of
+the above points wherein the dispenser being capable of
+

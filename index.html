@@ -1,0 +1,1646 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AURA — The handwash, reimagined</title>
+<meta name="description" content="AURA is an automated, touch-free handwashing system designed for a water-scarce world. Clinical-grade hygiene, precision-targeted water and soap." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&family=Noto+Serif+Arabic:wght@400;500;600&family=Noto+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --ivory: #F4F0E8;
+  --ivory-2: #EBE5D8;
+  --ivory-3: #DED6C4;
+  --ink: #15130F;
+  --ink-soft: #2A2723;
+  --muted: #6F6A61;
+  --line: #CFC8B7;
+  --copper: #B07848;
+  --copper-soft: #C8986B;
+  --aqua: #7FB0A7;
+  --aqua-deep: #3E6E68;
+  --serif: 'Cormorant Garamond', 'Noto Serif Arabic', Georgia, serif;
+  --sans: 'Inter', 'Noto Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --pad: clamp(24px, 5vw, 96px);
+  --max: 1440px;
+  --radius: 2px;
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+
+html[lang="ar"] {
+  --serif: 'Noto Serif Arabic', 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Noto Sans Arabic', 'Inter', -apple-system, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+html[lang="ar"] body {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+
+img, svg { display: block; max-width: 100%; }
+
+.wrap {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding-inline: var(--pad);
+}
+
+/* ============ NAV ============ */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 18px var(--pad);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: rgba(244, 240, 232, 0);
+  backdrop-filter: blur(0px);
+  transition: background .4s var(--ease), backdrop-filter .4s var(--ease), border-color .4s var(--ease);
+  border-bottom: 1px solid transparent;
+}
+.nav.scrolled {
+  background: rgba(244, 240, 232, 0.82);
+  backdrop-filter: blur(14px);
+  border-bottom-color: var(--line);
+}
+.brand {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: .24em;
+  color: var(--ink);
+}
+html[lang="ar"] .brand { letter-spacing: .05em; font-size: 24px; }
+
+.nav-links {
+  display: flex;
+  gap: clamp(14px, 2vw, 34px);
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+html[lang="ar"] .nav-links { text-transform: none; letter-spacing: 0; font-size: 14px; }
+.nav-links a { transition: opacity .2s var(--ease); opacity: .72; }
+.nav-links a:hover { opacity: 1; }
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+}
+
+.nav-right { display: flex; align-items: center; gap: 20px; }
+
+.lang-switch {
+  display: flex;
+  gap: 2px;
+  background: rgba(21,19,15,.05);
+  padding: 4px;
+  border-radius: 100px;
+  font-size: 12px;
+  letter-spacing: .06em;
+}
+.lang-switch button {
+  padding: 6px 11px;
+  border-radius: 100px;
+  font-weight: 500;
+  color: var(--muted);
+  transition: all .25s var(--ease);
+  line-height: 1;
+}
+.lang-switch button.active {
+  background: var(--ink);
+  color: var(--ivory);
+}
+.lang-switch button:hover:not(.active) { color: var(--ink); }
+
+.cta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 22px;
+  background: var(--ink);
+  color: var(--ivory);
+  border-radius: 100px;
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  transition: all .3s var(--ease);
+}
+html[lang="ar"] .cta-pill { text-transform: none; letter-spacing: 0; }
+.cta-pill:hover { background: var(--copper); color: var(--ivory); transform: translateY(-1px); }
+.cta-pill .arrow { width: 14px; height: 10px; }
+html[dir="rtl"] .cta-pill .arrow { transform: scaleX(-1); }
+
+@media (max-width: 700px) {
+  .cta-pill { display: none; }
+}
+
+/* ============ HERO ============ */
+.hero {
+  min-height: 100vh;
+  padding: 140px var(--pad) 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  max-width: var(--max);
+  margin: 0 auto;
+  position: relative;
+}
+@media (max-width: 980px) {
+  .hero { grid-template-columns: 1fr; gap: 40px; padding-top: 120px; }
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 20%; right: -10%;
+  width: 60vw; height: 60vw;
+  background: radial-gradient(circle, rgba(127, 176, 167, .14), transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+html[dir="rtl"] .hero::before { right: auto; left: -10%; }
+
+.hero-copy { position: relative; z-index: 2; }
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--copper);
+  margin-bottom: 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+html[lang="ar"] .eyebrow { letter-spacing: 0; text-transform: none; font-size: 14px; }
+.eyebrow::before {
+  content: "";
+  width: 32px; height: 1px;
+  background: var(--copper);
+}
+
+h1.display {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(48px, 7vw, 96px);
+  line-height: .98;
+  letter-spacing: -0.01em;
+  margin-bottom: 28px;
+  color: var(--ink);
+}
+html[lang="ar"] h1.display { line-height: 1.15; font-weight: 500; }
+
+.hero-sub {
+  font-size: clamp(16px, 1.35vw, 19px);
+  line-height: 1.65;
+  color: var(--ink-soft);
+  max-width: 540px;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+html[lang="ar"] .hero-sub { font-weight: 400; }
+
+.hero-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink);
+  padding: 12px 0;
+  position: relative;
+}
+html[lang="ar"] .text-link { text-transform: none; letter-spacing: 0; font-size: 14px; }
+.text-link::after {
+  content: "";
+  position: absolute;
+  bottom: 8px; left: 0; right: 0;
+  height: 1px; background: var(--ink);
+  transform-origin: left;
+  transition: transform .4s var(--ease);
+}
+html[dir="rtl"] .text-link::after { transform-origin: right; }
+.text-link:hover::after { transform: scaleX(.3); }
+
+/* Product SVG area */
+.hero-visual {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.device {
+  width: 100%;
+  max-width: 460px;
+  aspect-ratio: 0.6/1;
+  position: relative;
+  filter: drop-shadow(0 40px 80px rgba(21,19,15,.12));
+}
+
+.device svg { width: 100%; height: 100%; }
+
+/* ========= SECTION BASICS ========= */
+section { position: relative; }
+
+.section-pad {
+  padding: clamp(80px, 10vw, 160px) var(--pad);
+}
+
+.section-head {
+  max-width: 820px;
+  margin: 0 auto 80px;
+  text-align: center;
+}
+.section-head .eyebrow { justify-content: center; }
+.section-head .eyebrow::before,
+.section-head .eyebrow::after {
+  content: "";
+  width: 32px; height: 1px;
+  background: var(--copper);
+}
+.section-head .eyebrow::before { display: inline-block; }
+
+h2.section-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(36px, 5.2vw, 68px);
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 24px;
+}
+html[lang="ar"] h2.section-title { font-weight: 500; line-height: 1.25; }
+
+.lede {
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.7;
+  color: var(--ink-soft);
+  font-weight: 300;
+  max-width: 680px;
+  margin: 0 auto;
+}
+html[lang="ar"] .lede { font-weight: 400; }
+
+/* ========= MANIFESTO (DARK) ========= */
+.manifesto {
+  background: var(--ink);
+  color: var(--ivory);
+}
+.manifesto h2.section-title { color: var(--ivory); }
+.manifesto .lede { color: rgba(244,240,232,.78); }
+.manifesto .eyebrow { color: var(--copper-soft); }
+.manifesto .eyebrow::before,
+.manifesto .eyebrow::after { background: var(--copper-soft); }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(24px, 4vw, 80px);
+  margin-top: 100px;
+  padding-top: 60px;
+  border-top: 1px solid rgba(244,240,232,.14);
+}
+@media (max-width: 820px) {
+  .stats { grid-template-columns: 1fr; gap: 40px; }
+}
+.stat-num {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(56px, 6vw, 96px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--ivory);
+  margin-bottom: 16px;
+}
+.stat-label {
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(244,240,232,.64);
+  max-width: 260px;
+  font-weight: 300;
+}
+
+/* ========= PRODUCT FEATURE ========= */
+.product-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  max-width: var(--max);
+  margin: 0 auto;
+}
+@media (max-width: 980px) {
+  .product-split { grid-template-columns: 1fr; gap: 40px; }
+}
+
+.product-visual {
+  aspect-ratio: 5/6;
+  background: linear-gradient(140deg, var(--ivory-2), var(--ivory-3));
+  border-radius: 3px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.product-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 20%, rgba(255,255,255,.6), transparent 50%);
+  pointer-events: none;
+}
+
+.feature-list { list-style: none; margin-top: 40px; }
+.feature-list li {
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  align-items: baseline;
+}
+.feature-list li:last-child { border-bottom: 1px solid var(--line); }
+.feature-num {
+  font-family: var(--serif);
+  font-size: 14px;
+  color: var(--copper);
+  letter-spacing: .1em;
+  min-width: 30px;
+}
+.feature-body h4 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 20px;
+  margin-bottom: 6px;
+  color: var(--ink);
+}
+html[lang="ar"] .feature-body h4 { font-weight: 600; font-size: 22px; }
+.feature-body p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+  font-weight: 300;
+}
+html[lang="ar"] .feature-body p { font-weight: 400; font-size: 15px; }
+
+/* ========= TECH GRID ========= */
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  margin-top: 60px;
+}
+@media (max-width: 760px) { .tech-grid { grid-template-columns: 1fr; } }
+
+.tech-card {
+  background: var(--ivory);
+  padding: clamp(32px, 4vw, 56px);
+  position: relative;
+  min-height: 300px;
+  transition: background .4s var(--ease);
+}
+.tech-card:hover { background: #F8F5EE; }
+
+.tech-card .tech-icon {
+  width: 40px; height: 40px;
+  margin-bottom: 32px;
+  color: var(--copper);
+}
+.tech-card h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(24px, 2.2vw, 30px);
+  line-height: 1.15;
+  margin-bottom: 16px;
+  color: var(--ink);
+}
+html[lang="ar"] .tech-card h3 { font-weight: 500; line-height: 1.35; }
+.tech-card p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--muted);
+  font-weight: 300;
+  max-width: 420px;
+}
+html[lang="ar"] .tech-card p { font-weight: 400; }
+
+/* ========= IMPACT (WATER) ========= */
+.impact {
+  background: linear-gradient(160deg, #E9F0EE 0%, #DCE8E4 100%);
+  position: relative;
+  overflow: hidden;
+}
+.impact::before {
+  content: "";
+  position: absolute;
+  top: -30%; left: -10%;
+  width: 60%; height: 80%;
+  background: radial-gradient(circle, rgba(62,110,104,.12), transparent 60%);
+  pointer-events: none;
+}
+
+.impact .eyebrow { color: var(--aqua-deep); }
+.impact .eyebrow::before, .impact .eyebrow::after { background: var(--aqua-deep); }
+
+.impact-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(24px, 3vw, 60px);
+  margin-top: 80px;
+  text-align: center;
+}
+@media (max-width: 980px) { .impact-stats { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .impact-stats { grid-template-columns: 1fr; } }
+
+.impact-stat .stat-num {
+  color: var(--aqua-deep);
+  font-size: clamp(48px, 5vw, 80px);
+}
+.impact-stat .stat-label {
+  color: rgba(21,19,15,.68);
+  margin: 0 auto;
+  max-width: 220px;
+}
+
+/* ========= HYGIENE (HOSPITAL) ========= */
+.hygiene {
+  background: #0F1916;
+  color: var(--ivory);
+  position: relative;
+  overflow: hidden;
+}
+.hygiene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 70% 30%, rgba(127,176,167,.08), transparent 60%);
+  pointer-events: none;
+}
+.hygiene h2.section-title { color: var(--ivory); }
+.hygiene .eyebrow { color: var(--aqua); }
+.hygiene .eyebrow::before, .hygiene .eyebrow::after { background: var(--aqua); }
+.hygiene .lede { color: rgba(244,240,232,.75); }
+
+.hygiene-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+  margin-top: 60px;
+}
+@media (max-width: 980px) { .hygiene-body { grid-template-columns: 1fr; gap: 40px; } }
+
+.hygiene-copy p {
+  color: rgba(244,240,232,.78);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+html[lang="ar"] .hygiene-copy p { font-weight: 400; }
+
+.check-list { list-style: none; }
+.check-list li {
+  padding: 20px 0;
+  border-top: 1px solid rgba(244,240,232,.14);
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: 16px;
+  align-items: start;
+  font-size: 15px;
+  line-height: 1.55;
+  color: rgba(244,240,232,.88);
+  font-weight: 300;
+}
+html[lang="ar"] .check-list li { font-weight: 400; }
+.check-list li:last-child { border-bottom: 1px solid rgba(244,240,232,.14); }
+.check-list svg { color: var(--aqua); margin-top: 3px; }
+
+/* ========= SPECS ========= */
+.specs-table {
+  border-top: 1px solid var(--line);
+  margin-top: 60px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.specs-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: baseline;
+}
+@media (max-width: 560px) {
+  .specs-row { grid-template-columns: 1fr; gap: 6px; padding: 16px 0; }
+}
+.spec-key {
+  font-size: 13px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+html[lang="ar"] .spec-key { text-transform: none; letter-spacing: 0; font-size: 14px; }
+.spec-val {
+  font-family: var(--serif);
+  font-size: 19px;
+  color: var(--ink);
+  font-weight: 400;
+}
+html[lang="ar"] .spec-val { font-family: var(--sans); font-weight: 500; }
+
+/* ========= CONTACT ========= */
+.contact {
+  background: var(--ivory-2);
+}
+.contact-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  margin-top: 60px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  text-align: start;
+}
+.contact-form > * { background: var(--ivory); padding: 22px 26px; }
+.contact-form .full { grid-column: 1 / -1; }
+@media (max-width: 640px) { .contact-form { grid-template-columns: 1fr; } }
+
+.field label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+html[lang="ar"] .field label { text-transform: none; letter-spacing: 0; font-size: 13px; }
+.field input, .field textarea {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  font-family: var(--sans);
+  font-size: 16px;
+  color: var(--ink);
+  outline: none;
+  padding: 0;
+}
+html[lang="ar"] .field input, html[lang="ar"] .field textarea { font-size: 17px; }
+.field input::placeholder, .field textarea::placeholder { color: rgba(21,19,15,.3); }
+.field textarea { resize: vertical; min-height: 80px; }
+
+.submit-row { display: flex; justify-content: center; align-items: center; gap: 24px; background: transparent !important; padding: 0 !important; }
+.submit-btn {
+  padding: 18px 40px;
+  background: var(--ink);
+  color: var(--ivory);
+  border-radius: 100px;
+  font-size: 13px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  transition: all .3s var(--ease);
+}
+html[lang="ar"] .submit-btn { text-transform: none; letter-spacing: 0; font-size: 14px; }
+.submit-btn:hover { background: var(--copper); transform: translateY(-1px); }
+
+/* ========= FOOTER ========= */
+footer {
+  background: var(--ink);
+  color: var(--ivory);
+  padding: 80px var(--pad) 40px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding-bottom: 60px;
+  border-bottom: 1px solid rgba(244,240,232,.14);
+}
+@media (max-width: 820px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; } }
+@media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
+
+.foot-brand {
+  font-family: var(--serif);
+  font-size: 28px;
+  letter-spacing: .24em;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+html[lang="ar"] .foot-brand { letter-spacing: .05em; }
+.foot-tag {
+  color: rgba(244,240,232,.62);
+  font-size: 15px;
+  max-width: 320px;
+  font-weight: 300;
+}
+
+.foot-col h5 {
+  font-size: 11px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: rgba(244,240,232,.48);
+  margin-bottom: 22px;
+  font-weight: 500;
+}
+html[lang="ar"] .foot-col h5 { text-transform: none; letter-spacing: 0; font-size: 13px; }
+.foot-col ul { list-style: none; }
+.foot-col li {
+  padding: 7px 0;
+  color: rgba(244,240,232,.78);
+  font-size: 14px;
+  font-weight: 300;
+  transition: color .2s;
+}
+.foot-col li:hover { color: var(--ivory); }
+
+.foot-bottom {
+  max-width: var(--max);
+  margin: 40px auto 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  font-size: 12px;
+  color: rgba(244,240,232,.48);
+  flex-wrap: wrap;
+}
+html[lang="ar"] .foot-bottom { font-size: 13px; }
+
+/* ========= SCROLL REVEAL ========= */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s var(--ease), transform 1s var(--ease);
+}
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ========= RTL TWEAKS ========= */
+html[dir="rtl"] .feature-list li,
+html[dir="rtl"] .check-list li { direction: rtl; }
+
+html[dir="rtl"] .foot-bottom { flex-direction: row-reverse; }
+
+/* subtle device spray animation */
+@keyframes spray {
+  0% { opacity: 0; transform: translateY(-4px); }
+  30% { opacity: .7; }
+  100% { opacity: 0; transform: translateY(16px); }
+}
+
+.spray-line {
+  animation: spray 2.4s ease-in-out infinite;
+}
+.spray-line:nth-child(even) { animation-delay: 1.2s; }
+
+/* cursor dot for intrigue */
+.cursor-dot {
+  position: fixed;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--copper);
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: multiply;
+  transition: transform .12s var(--ease), opacity .3s;
+  opacity: 0;
+  transform: translate(-50%, -50%);
+}
+@media (hover: hover) and (pointer: fine) {
+  .cursor-dot { opacity: .9; }
+}
+</style>
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- =================== NAV =================== -->
+<nav class="nav" id="nav">
+  <a href="#" class="brand">AURA</a>
+  <div class="nav-links">
+    <a href="#product" data-i18n="nav.product">Product</a>
+    <a href="#tech" data-i18n="nav.tech">Technology</a>
+    <a href="#impact" data-i18n="nav.impact">Impact</a>
+    <a href="#hygiene" data-i18n="nav.hygiene">Hygiene</a>
+    <a href="#specs" data-i18n="nav.specs">Specifications</a>
+  </div>
+  <div class="nav-right">
+    <div class="lang-switch" role="tablist" aria-label="Language">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+      <button data-lang="ar">ع</button>
+    </div>
+    <a href="#contact" class="cta-pill">
+      <span data-i18n="nav.cta">Enquire</span>
+      <svg class="arrow" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h13M9 1l4 4-4 4"/></svg>
+    </a>
+  </div>
+</nav>
+
+<!-- =================== HERO =================== -->
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow reveal"><span data-i18n="hero.eyebrow">Introducing AURA</span></div>
+    <h1 class="display reveal" data-i18n="hero.headline">The handwash, reimagined.</h1>
+    <p class="hero-sub reveal" data-i18n="hero.sub">An open cavity. Atomised water and plain soap, precision-targeted to your hands. A full five-step wash in under thirty seconds, with a fraction of the water.</p>
+    <div class="hero-actions reveal">
+      <a href="#contact" class="cta-pill">
+        <span data-i18n="hero.cta">Enquire</span>
+        <svg class="arrow" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h13M9 1l4 4-4 4"/></svg>
+      </a>
+      <a href="#product" class="text-link"><span data-i18n="hero.cta2">See how it works</span></a>
+    </div>
+  </div>
+
+  <div class="hero-visual reveal">
+    <div class="device">
+      <!-- Minimalist device rendering -->
+      <svg viewBox="0 0 460 760" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#F6F2E9"/>
+            <stop offset="50%" stop-color="#EEE8D8"/>
+            <stop offset="100%" stop-color="#D6CCB3"/>
+          </linearGradient>
+          <linearGradient id="screenGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1E1C18"/>
+            <stop offset="100%" stop-color="#0B0A08"/>
+          </linearGradient>
+          <linearGradient id="cavityGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#C8BFA8"/>
+            <stop offset="100%" stop-color="#ECE5D3"/>
+          </linearGradient>
+          <linearGradient id="railGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#B8A077"/>
+            <stop offset="100%" stop-color="#8A744E"/>
+          </linearGradient>
+          <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0%" stop-color="#7FB0A7" stop-opacity="0.5"/>
+            <stop offset="100%" stop-color="#7FB0A7" stop-opacity="0"/>
+          </radialGradient>
+          <filter id="soft"><feGaussianBlur stdDeviation="1"/></filter>
+        </defs>
+
+        <!-- Main body -->
+        <rect x="40" y="30" width="380" height="700" rx="6" fill="url(#bodyGrad)" />
+        <rect x="40" y="30" width="380" height="700" rx="6" fill="none" stroke="#C6BBA3" stroke-width="1"/>
+
+        <!-- Subtle top highlight -->
+        <rect x="40" y="30" width="380" height="60" rx="6" fill="white" opacity="0.35"/>
+
+        <!-- Display screen -->
+        <rect x="80" y="80" width="300" height="190" rx="4" fill="url(#screenGrad)"/>
+        <!-- camera dot -->
+        <circle cx="230" cy="92" r="2" fill="#2A2620"/>
+        <!-- subtle display content -->
+        <circle cx="230" cy="175" r="36" fill="none" stroke="#7FB0A7" stroke-width="1" opacity="0.5"/>
+        <circle cx="230" cy="175" r="22" fill="none" stroke="#7FB0A7" stroke-width="1" opacity="0.7"/>
+        <text x="230" y="240" text-anchor="middle" fill="#7FB0A7" font-family="Inter, sans-serif" font-size="10" opacity="0.85" letter-spacing="2">READY</text>
+
+        <!-- Cavity opening -->
+        <path d="M 80 310 L 380 310 L 380 620 Q 380 640 360 640 L 100 640 Q 80 640 80 620 Z" fill="url(#cavityGrad)" />
+        <!-- Cavity top lip -->
+        <rect x="80" y="305" width="300" height="10" fill="#A8997C"/>
+        <!-- Cavity inner shadow -->
+        <path d="M 80 310 L 380 310 L 380 330 L 80 330 Z" fill="#000" opacity="0.15"/>
+
+        <!-- Vertical rails inside cavity -->
+        <rect x="92" y="330" width="8" height="290" rx="2" fill="url(#railGrad)"/>
+        <rect x="360" y="330" width="8" height="290" rx="2" fill="url(#railGrad)"/>
+
+        <!-- Moving dispenser bars -->
+        <rect x="86" y="395" width="20" height="34" rx="2" fill="#5A4D33"/>
+        <rect x="354" y="395" width="20" height="34" rx="2" fill="#5A4D33"/>
+        <!-- dispenser nozzle dots -->
+        <circle cx="108" cy="405" r="1.5" fill="#C8986B"/>
+        <circle cx="108" cy="412" r="1.5" fill="#C8986B"/>
+        <circle cx="108" cy="419" r="1.5" fill="#C8986B"/>
+        <circle cx="352" cy="405" r="1.5" fill="#C8986B"/>
+        <circle cx="352" cy="412" r="1.5" fill="#C8986B"/>
+        <circle cx="352" cy="419" r="1.5" fill="#C8986B"/>
+
+        <!-- Spray mist (animated) -->
+        <g opacity="0.6">
+          <line class="spray-line" x1="118" y1="412" x2="180" y2="445" stroke="#7FB0A7" stroke-width="0.6" filter="url(#soft)"/>
+          <line class="spray-line" x1="118" y1="412" x2="200" y2="430" stroke="#7FB0A7" stroke-width="0.4" filter="url(#soft)"/>
+          <line class="spray-line" x1="342" y1="412" x2="280" y2="445" stroke="#7FB0A7" stroke-width="0.6" filter="url(#soft)"/>
+          <line class="spray-line" x1="342" y1="412" x2="260" y2="430" stroke="#7FB0A7" stroke-width="0.4" filter="url(#soft)"/>
+        </g>
+
+        <!-- Suggestion of hands (very subtle) -->
+        <ellipse cx="230" cy="470" rx="50" ry="90" fill="#C8986B" opacity="0.08"/>
+
+        <!-- Cavity base with drain -->
+        <ellipse cx="230" cy="640" rx="140" ry="10" fill="#A8997C" opacity="0.6"/>
+        <circle cx="230" cy="640" r="8" fill="#3A3328"/>
+
+        <!-- Ambient glow at cavity -->
+        <ellipse cx="230" cy="470" rx="180" ry="140" fill="url(#glow)" opacity="0.6"/>
+
+        <!-- Base plinth -->
+        <rect x="60" y="710" width="340" height="20" rx="2" fill="#C6BBA3"/>
+
+        <!-- Model number -->
+        <text x="230" y="700" text-anchor="middle" fill="#8A7E65" font-family="Inter, sans-serif" font-size="8" letter-spacing="4">AURA — H01</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- =================== MANIFESTO =================== -->
+<section class="section-pad manifesto" id="manifesto">
+  <div class="section-head">
+    <div class="eyebrow reveal"><span data-i18n="manifesto.eyebrow">Why AURA exists</span></div>
+    <h2 class="section-title reveal" data-i18n="manifesto.title">A world short of water cannot afford to waste it.</h2>
+    <p class="lede reveal" data-i18n="manifesto.body">A quarter of the planet lives in water stress. The average sink-and-tap wastes up to ninety per cent of what it dispenses. And ninety-seven of every hundred people still wash their hands incorrectly. AURA was engineered for the world as it is — and as it is becoming.</p>
+  </div>
+
+  <div class="stats wrap">
+    <div class="reveal">
+      <div class="stat-num">25<span style="font-size:.5em;">%</span></div>
+      <div class="stat-label" data-i18n="manifesto.stat1">of the world lives in high water stress</div>
+    </div>
+    <div class="reveal">
+      <div class="stat-num">≤ 90<span style="font-size:.5em;">%</span></div>
+      <div class="stat-label" data-i18n="manifesto.stat2">of tap water never touches the hand</div>
+    </div>
+    <div class="reveal">
+      <div class="stat-num">3 / 100</div>
+      <div class="stat-label" data-i18n="manifesto.stat3">wash their hands the way health authorities recommend</div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== PRODUCT =================== -->
+<section class="section-pad" id="product">
+  <div class="product-split">
+    <div class="product-visual reveal">
+      <!-- Detail SVG: cavity cross-section -->
+      <svg viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg" style="width:85%; height:auto;">
+        <defs>
+          <linearGradient id="detailBody" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#F6F2E9"/>
+            <stop offset="100%" stop-color="#D6CCB3"/>
+          </linearGradient>
+          <linearGradient id="handGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#D9BA95"/>
+            <stop offset="100%" stop-color="#B28C65"/>
+          </linearGradient>
+        </defs>
+        <!-- cutaway walls -->
+        <rect x="40" y="20" width="20" height="420" fill="url(#detailBody)" stroke="#B8A77F" stroke-width="1"/>
+        <rect x="340" y="20" width="20" height="420" fill="url(#detailBody)" stroke="#B8A77F" stroke-width="1"/>
+        <!-- base -->
+        <path d="M 40 440 Q 200 460 360 440 L 360 460 L 40 460 Z" fill="url(#detailBody)" stroke="#B8A77F" stroke-width="1"/>
+        <!-- rails -->
+        <rect x="65" y="60" width="6" height="360" rx="2" fill="#8A744E"/>
+        <rect x="329" y="60" width="6" height="360" rx="2" fill="#8A744E"/>
+        <!-- dispenser bars at current position -->
+        <rect x="58" y="180" width="20" height="28" rx="2" fill="#5A4D33"/>
+        <rect x="322" y="180" width="20" height="28" rx="2" fill="#5A4D33"/>
+        <!-- hand silhouette -->
+        <path d="M 180 180
+                 Q 170 170 168 160
+                 L 168 130 Q 170 124 176 124 Q 182 124 183 130 L 183 162
+                 Q 184 160 190 160 L 190 120 Q 192 114 198 114 Q 204 114 205 120 L 205 162
+                 Q 206 160 212 160 L 212 126 Q 214 120 220 120 Q 226 120 227 126 L 227 164
+                 Q 228 162 234 162 L 234 140 Q 236 134 242 134 Q 248 134 249 140 L 249 180
+                 Q 250 200 242 220 L 230 360 Q 226 390 200 390 Q 174 390 170 360 L 160 220 Q 158 210 160 200 Z"
+              fill="url(#handGrad)" opacity="0.85"/>
+        <!-- other hand (mirrored) -->
+        <g transform="translate(400 0) scale(-1 1)">
+          <path d="M 180 180
+                   Q 170 170 168 160
+                   L 168 130 Q 170 124 176 124 Q 182 124 183 130 L 183 162
+                   Q 184 160 190 160 L 190 120 Q 192 114 198 114 Q 204 114 205 120 L 205 162
+                   Q 206 160 212 160 L 212 126 Q 214 120 220 120 Q 226 120 227 126 L 227 164
+                   Q 228 162 234 162 L 234 140 Q 236 134 242 134 Q 248 134 249 140 L 249 180
+                   Q 250 200 242 220 L 230 360 Q 226 390 200 390 Q 174 390 170 360 L 160 220 Q 158 210 160 200 Z"
+                fill="url(#handGrad)" opacity="0.7"/>
+        </g>
+        <!-- spray lines (many) -->
+        <g stroke="#7FB0A7" stroke-width="0.8" opacity="0.7">
+          <line x1="80" y1="195" x2="155" y2="210"/>
+          <line x1="80" y1="200" x2="160" y2="230"/>
+          <line x1="80" y1="205" x2="155" y2="250"/>
+          <line x1="320" y1="195" x2="245" y2="210"/>
+          <line x1="320" y1="200" x2="240" y2="230"/>
+          <line x1="320" y1="205" x2="245" y2="250"/>
+        </g>
+        <!-- mist dots -->
+        <g fill="#7FB0A7" opacity="0.5">
+          <circle cx="140" cy="230" r="1.2"/>
+          <circle cx="155" cy="248" r="1"/>
+          <circle cx="170" cy="220" r="0.8"/>
+          <circle cx="260" cy="230" r="1.2"/>
+          <circle cx="245" cy="248" r="1"/>
+          <circle cx="230" cy="220" r="0.8"/>
+        </g>
+        <!-- Annotation lines -->
+        <g stroke="#B07848" stroke-width="0.6" fill="none">
+          <line x1="68" y1="194" x2="20" y2="180"/>
+          <circle cx="15" cy="180" r="3" fill="#B07848"/>
+        </g>
+        <text x="20" y="172" fill="#8A7E65" font-family="Inter, sans-serif" font-size="7" letter-spacing="1">DISPENSER</text>
+      </svg>
+    </div>
+
+    <div class="product-copy">
+      <div class="eyebrow reveal"><span data-i18n="product.eyebrow">The product</span></div>
+      <h2 class="section-title reveal" style="text-align:start;" data-i18n="product.title">Engineered around the hand. Not the tap.</h2>
+      <p class="lede reveal" style="margin:0; max-width: none;" data-i18n="product.body">AURA removes the faucet entirely. Two slender dispensers travel down the cavity on either side of your hands, atomising plain water and plain soap only where skin is found. The effect is a perfect glove of coverage — both hands, both sides, simultaneously — with no wasted spray.</p>
+
+      <ul class="feature-list reveal">
+        <li>
+          <span class="feature-num">01</span>
+          <div class="feature-body">
+            <h4 data-i18n="product.f1.title">Open cavity</h4>
+            <p data-i18n="product.f1.body">Room for both hands, free movement, and the rubbing that the CDC actually recommends.</p>
+          </div>
+        </li>
+        <li>
+          <span class="feature-num">02</span>
+          <div class="feature-body">
+            <h4 data-i18n="product.f2.title">Dual precision dispensers</h4>
+            <p data-i18n="product.f2.body">Two vertical rails carry arrays of atomising nozzles. They track the hand, not the other way around.</p>
+          </div>
+        </li>
+        <li>
+          <span class="feature-num">03</span>
+          <div class="feature-body">
+            <h4 data-i18n="product.f3.title">Machine-vision sensors</h4>
+            <p data-i18n="product.f3.body">Hand location, orientation and size mapped in three dimensions, in real time.</p>
+          </div>
+        </li>
+        <li>
+          <span class="feature-num">04</span>
+          <div class="feature-body">
+            <h4 data-i18n="product.f4.title">HEPA-filtered drying</h4>
+            <p data-i18n="product.f4.body">Clean, warm air at the cavity entrance. No separate dryer station to cross the room to.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- =================== TECHNOLOGY =================== -->
+<section class="section-pad" id="tech" style="background: var(--ivory-2);">
+  <div class="section-head">
+    <div class="eyebrow reveal"><span data-i18n="tech.eyebrow">Technology</span></div>
+    <h2 class="section-title reveal" data-i18n="tech.title">Quietly intelligent.</h2>
+    <p class="lede reveal" data-i18n="tech.body">Every element of AURA is sensed, considered, and served automatically. You never touch a surface. You never think about the sequence.</p>
+  </div>
+
+  <div class="tech-grid wrap">
+    <div class="tech-card reveal">
+      <svg class="tech-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="20" cy="20" r="3"/>
+        <circle cx="20" cy="20" r="9"/>
+        <circle cx="20" cy="20" r="15" opacity=".4"/>
+        <path d="M20 2v4M20 34v4M2 20h4M34 20h4"/>
+      </svg>
+      <h3 data-i18n="tech.c1.title">Precision targeting</h3>
+      <p data-i18n="tech.c1.body">Machine-vision sensors map your hands fifty times per second. Only the nozzles whose spray will meet skin fire. The rest stay silent. Water follows the hand, not the other way around.</p>
+    </div>
+    <div class="tech-card reveal">
+      <svg class="tech-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M14 24 V12 a2 2 0 1 1 4 0 V20 V8 a2 2 0 1 1 4 0 V20 V10 a2 2 0 1 1 4 0 V22 V14 a2 2 0 1 1 4 0 V26 Q30 34 22 34 H20 Q12 34 12 26 V22"/>
+      </svg>
+      <h3 data-i18n="tech.c2.title">Gesture and voice, without contact</h3>
+      <p data-i18n="tech.c2.body">Extend the rinse with a wave. Request a heavy-duty pre-wash by voice. AURA responds without a single surface touched.</p>
+    </div>
+    <div class="tech-card reveal">
+      <svg class="tech-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="20" cy="20" r="15"/>
+        <path d="M14 20 l4 4 l8-8"/>
+      </svg>
+      <h3 data-i18n="tech.c3.title">A CDC-compliant sequence, every time</h3>
+      <p data-i18n="tech.c3.body">Wet. Soap. Rub. Rinse. Dry. Delivered in the right order, for the right duration — without the user needing to think about the five steps.</p>
+    </div>
+    <div class="tech-card reveal">
+      <svg class="tech-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M20 6 C14 14 10 18 10 24 a10 10 0 0 0 20 0 c0-6-4-10-10-18z"/>
+      </svg>
+      <h3 data-i18n="tech.c4.title">Plain soap. No antimicrobials.</h3>
+      <p data-i18n="tech.c4.body">Antimicrobial washes breed resistant bacteria. AURA uses only what the CDC, FDA and WHO agree on — plain soap and water.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =================== IMPACT =================== -->
+<section class="section-pad impact" id="impact">
+  <div class="section-head">
+    <div class="eyebrow reveal"><span data-i18n="impact.eyebrow">Impact</span></div>
+    <h2 class="section-title reveal" data-i18n="impact.title">Less water. Less soap. More washes.</h2>
+    <p class="lede reveal" data-i18n="impact.body">Because AURA sprays only where skin is, every wash uses a fraction of what a running tap would. Installed across a hospital, an airport or a school, that saving compounds into the millions of litres — every year.</p>
+  </div>
+
+  <div class="impact-stats wrap">
+    <div class="impact-stat reveal">
+      <div class="stat-num"><span data-counter="80">0</span>%</div>
+      <div class="stat-label" data-i18n="impact.s1">Up to this much less water, per wash</div>
+    </div>
+    <div class="impact-stat reveal">
+      <div class="stat-num"><span data-counter="70">0</span>%</div>
+      <div class="stat-label" data-i18n="impact.s2">Up to this much less soap, per wash</div>
+    </div>
+    <div class="impact-stat reveal">
+      <div class="stat-num">≈ <span data-counter="60">0</span></div>
+      <div class="stat-label" data-i18n="impact.s3">Thorough washes per litre of water</div>
+    </div>
+    <div class="impact-stat reveal">
+      <div class="stat-num">0 g</div>
+      <div class="stat-label" data-i18n="impact.s4">Of antimicrobial agents per wash</div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== HYGIENE =================== -->
+<section class="section-pad hygiene" id="hygiene">
+  <div class="section-head">
+    <div class="eyebrow reveal"><span data-i18n="hygiene.eyebrow">For clinical environments</span></div>
+    <h2 class="section-title reveal" data-i18n="hygiene.title">Clinical-grade, from the first gesture to the last.</h2>
+  </div>
+
+  <div class="hygiene-body wrap">
+    <div class="hygiene-copy reveal">
+      <p data-i18n="hygiene.p1">No handle, no tap, no shared screen. Every interaction is touch-free — from the moment a user approaches the station to the moment their hands leave it dry.</p>
+      <p data-i18n="hygiene.p2">The cavity's open sides allow air to circulate freely, keeping surfaces dry and discouraging the growth of mould and pathogens. Integrated HEPA filtration purifies the air around the unit, and a wireless back-end alerts facilities the moment consumables run low.</p>
+    </div>
+    <ul class="check-list reveal">
+      <li>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10l4 4 8-10"/></svg>
+        <span data-i18n="hygiene.b1">Fully contactless, from approach to dry.</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10l4 4 8-10"/></svg>
+        <span data-i18n="hygiene.b2">HEPA-grade air purification built into the housing.</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10l4 4 8-10"/></svg>
+        <span data-i18n="hygiene.b3">Self-monitoring consumables — soap, filter — with wireless alerts.</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10l4 4 8-10"/></svg>
+        <span data-i18n="hygiene.b4">Antimicrobial-free by design — aligned with CDC, FDA and WHO.</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10l4 4 8-10"/></svg>
+        <span data-i18n="hygiene.b5">Voice and gesture control — accessible for visually impaired users.</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- =================== SPECS =================== -->
+<section class="section-pad" id="specs">
+  <div class="section-head">
+    <div class="eyebrow reveal"><span data-i18n="specs.eyebrow">The details</span></div>
+    <h2 class="section-title reveal" data-i18n="specs.title">Specifications.</h2>
+  </div>
+
+  <div class="specs-table wrap reveal">
+    <div class="specs-row"><span class="spec-key" data-i18n="specs.k1">Height</span><span class="spec-val">1430 mm</span></div>
+    <div class="specs-row"><span class="spec-key" data-i18n="specs.k2">Width</span><span class="spec-val">520 mm</span></div>
+    <div class="specs-row"><span class="spec-key" data-i18n="specs.k3">Depth</span><span class="spec-val">340 mm</span></div>
+    <div class="specs-row"><span class="spec-key" data-i18n="specs.k4">Cavity depth</span><span class="spec-val">300 mm</span></div>
+    <div class="specs-row"><span class="spec-key" data-i18n="specs.k5">Water, standard wash</span><span class="spec-val" data-i18n="specs.v5">0.4 L (typ.)</span></div>
+    <div class="specs-row"><span class="spec-key" data-i18n="specs.k6">Soap, standard wash</span><span class="spec-val" data-i18n="specs.v6">0.6 ml (typ.)</span></div>
+    <div class="specs-row"><span class="spec-key" data-i18n="specs.k7">Power</span><span class="spec-val">220–240 V AC, 50/60 Hz</span></div>
+    <div class="specs-row"><span class="spec-key" data-i18n="specs.k8">Connectivity</span><span class="spec-val" data-i18n="specs.v8">Wi-Fi, Ethernet</span></div>
+    <div class="specs-row"><span class="spec-key" data-i18n="specs.k9">Materials</span><span class="spec-val" data-i18n="specs.v9">Recycled aluminium; antibacterial polymer cavity</span></div>
+    <div class="specs-row"><span class="spec-key" data-i18n="specs.k10">Finishes</span><span class="spec-val" data-i18n="specs.v10">Matte ivory · Brushed graphite · Copper</span></div>
+    <div class="specs-row"><span class="spec-key" data-i18n="specs.k11">Certifications (planned)</span><span class="spec-val">IPX4 · CE · UL · NSF-61</span></div>
+  </div>
+</section>
+
+<!-- =================== CONTACT =================== -->
+<section class="section-pad contact" id="contact">
+  <div class="contact-inner">
+    <div class="eyebrow reveal"><span data-i18n="contact.eyebrow">Enquire</span></div>
+    <h2 class="section-title reveal" data-i18n="contact.title">Bring AURA to your facility.</h2>
+    <p class="lede reveal" data-i18n="contact.body">We work with hospitals, airports, hotel groups and public institutions ready to rethink handwashing. Tell us where you are, and we'll be in touch.</p>
+
+    <form class="contact-form reveal" onsubmit="event.preventDefault(); alert(window.__aura_submit_msg || 'Thank you — we\\'ll be in touch.')">
+      <div class="field"><label data-i18n="contact.f1">Institution</label><input type="text" placeholder="—" required /></div>
+      <div class="field"><label data-i18n="contact.f2">Contact</label><input type="text" placeholder="—" required /></div>
+      <div class="field"><label data-i18n="contact.f3">Email</label><input type="email" placeholder="—" required /></div>
+      <div class="field"><label data-i18n="contact.f4">Location</label><input type="text" placeholder="—" /></div>
+      <div class="field full"><label data-i18n="contact.f5">Message</label><textarea placeholder="—"></textarea></div>
+      <div class="full submit-row">
+        <button type="submit" class="submit-btn" data-i18n="contact.submit">Send enquiry</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="foot-brand">AURA</div>
+      <p class="foot-tag" data-i18n="foot.tag">Smart hygiene. Responsible design. For a world that cannot spare another drop.</p>
+    </div>
+    <div class="foot-col">
+      <h5 data-i18n="foot.c1">Product</h5>
+      <ul>
+        <li data-i18n="nav.product">Product</li>
+        <li data-i18n="nav.tech">Technology</li>
+        <li data-i18n="nav.impact">Impact</li>
+        <li data-i18n="nav.specs">Specifications</li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5 data-i18n="foot.c2">Company</h5>
+      <ul>
+        <li data-i18n="foot.manifesto">Manifesto</li>
+        <li data-i18n="foot.press">Press</li>
+        <li data-i18n="foot.careers">Careers</li>
+        <li data-i18n="foot.contact">Contact</li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5 data-i18n="foot.c3">Legal</h5>
+      <ul>
+        <li data-i18n="foot.privacy">Privacy</li>
+        <li data-i18n="foot.terms">Terms</li>
+        <li data-i18n="foot.patents">Patents</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span data-i18n="foot.copy">© 2026 Aura Hygiene Ltd. Patent publication US 2024/0026663 A1. London, United Kingdom.</span>
+    <span>EN · ES · العربية</span>
+  </div>
+</footer>
+
+<script>
+// ==================== i18n ====================
+const I18N = {
+  en: {
+    "nav.product": "Product",
+    "nav.tech": "Technology",
+    "nav.impact": "Impact",
+    "nav.hygiene": "Hygiene",
+    "nav.specs": "Specifications",
+    "nav.cta": "Enquire",
+
+    "hero.eyebrow": "Introducing AURA",
+    "hero.headline": "The handwash, reimagined.",
+    "hero.sub": "An open cavity. Atomised water and plain soap, precision-targeted to your hands. A full five-step wash in under thirty seconds, with a fraction of the water.",
+    "hero.cta": "Enquire",
+    "hero.cta2": "See how it works",
+
+    "manifesto.eyebrow": "Why AURA exists",
+    "manifesto.title": "A world short of water cannot afford to waste it.",
+    "manifesto.body": "A quarter of the planet lives in water stress. The average sink-and-tap wastes up to ninety per cent of what it dispenses. And ninety-seven of every hundred people still wash their hands incorrectly. AURA was engineered for the world as it is — and as it is becoming.",
+    "manifesto.stat1": "of the world lives in high water stress",
+    "manifesto.stat2": "of tap water never touches the hand",
+    "manifesto.stat3": "wash their hands the way health authorities recommend",
+
+    "product.eyebrow": "The product",
+    "product.title": "Engineered around the hand. Not the tap.",
+    "product.body": "AURA removes the faucet entirely. Two slender dispensers travel down the cavity on either side of your hands, atomising plain water and plain soap only where skin is found. The effect is a perfect glove of coverage — both hands, both sides, simultaneously — with no wasted spray.",
+    "product.f1.title": "Open cavity",
+    "product.f1.body": "Room for both hands, free movement, and the rubbing that the CDC actually recommends.",
+    "product.f2.title": "Dual precision dispensers",
+    "product.f2.body": "Two vertical rails carry arrays of atomising nozzles. They track the hand, not the other way around.",
+    "product.f3.title": "Machine-vision sensors",
+    "product.f3.body": "Hand location, orientation and size mapped in three dimensions, in real time.",
+    "product.f4.title": "HEPA-filtered drying",
+    "product.f4.body": "Clean, warm air at the cavity entrance. No separate dryer station to cross the room to.",
+
+    "tech.eyebrow": "Technology",
+    "tech.title": "Quietly intelligent.",
+    "tech.body": "Every element of AURA is sensed, considered, and served automatically. You never touch a surface. You never think about the sequence.",
+    "tech.c1.title": "Precision targeting",
+    "tech.c1.body": "Machine-vision sensors map your hands fifty times per second. Only the nozzles whose spray will meet skin fire. The rest stay silent. Water follows the hand, not the other way around.",
+    "tech.c2.title": "Gesture and voice, without contact",
+    "tech.c2.body": "Extend the rinse with a wave. Request a heavy-duty pre-wash by voice. AURA responds without a single surface touched.",
+    "tech.c3.title": "A CDC-compliant sequence, every time",
+    "tech.c3.body": "Wet. Soap. Rub. Rinse. Dry. Delivered in the right order, for the right duration — without the user needing to think about the five steps.",
+    "tech.c4.title": "Plain soap. No antimicrobials.",
+    "tech.c4.body": "Antimicrobial washes breed resistant bacteria. AURA uses only what the CDC, FDA and WHO agree on — plain soap and water.",
+
+    "impact.eyebrow": "Impact",
+    "impact.title": "Less water. Less soap. More washes.",
+    "impact.body": "Because AURA sprays only where skin is, every wash uses a fraction of what a running tap would. Installed across a hospital, an airport or a school, that saving compounds into the millions of litres — every year.",
+    "impact.s1": "Up to this much less water, per wash",
+    "impact.s2": "Up to this much less soap, per wash",
+    "impact.s3": "Thorough washes per litre of water",
+    "impact.s4": "Of antimicrobial agents per wash",
+
+    "hygiene.eyebrow": "For clinical environments",
+    "hygiene.title": "Clinical-grade, from the first gesture to the last.",
+    "hygiene.p1": "No handle, no tap, no shared screen. Every interaction is touch-free — from the moment a user approaches the station to the moment their hands leave it dry.",
+    "hygiene.p2": "The cavity's open sides allow air to circulate freely, keeping surfaces dry and discouraging the growth of mould and pathogens. Integrated HEPA filtration purifies the air around the unit, and a wireless back-end alerts facilities the moment consumables run low.",
+    "hygiene.b1": "Fully contactless, from approach to dry.",
+    "hygiene.b2": "HEPA-grade air purification built into the housing.",
+    "hygiene.b3": "Self-monitoring consumables — soap, filter — with wireless alerts.",
+    "hygiene.b4": "Antimicrobial-free by design — aligned with CDC, FDA and WHO.",
+    "hygiene.b5": "Voice and gesture control — accessible for visually impaired users.",
+
+    "specs.eyebrow": "The details",
+    "specs.title": "Specifications.",
+    "specs.k1": "Height",
+    "specs.k2": "Width",
+    "specs.k3": "Depth",
+    "specs.k4": "Cavity depth",
+    "specs.k5": "Water, standard wash",
+    "specs.v5": "0.4 L (typ.)",
+    "specs.k6": "Soap, standard wash",
+    "specs.v6": "0.6 ml (typ.)",
+    "specs.k7": "Power",
+    "specs.k8": "Connectivity",
+    "specs.v8": "Wi-Fi, Ethernet",
+    "specs.k9": "Materials",
+    "specs.v9": "Recycled aluminium; antibacterial polymer cavity",
+    "specs.k10": "Finishes",
+    "specs.v10": "Matte ivory · Brushed graphite · Copper",
+    "specs.k11": "Certifications (planned)",
+
+    "contact.eyebrow": "Enquire",
+    "contact.title": "Bring AURA to your facility.",
+    "contact.body": "We work with hospitals, airports, hotel groups and public institutions ready to rethink handwashing. Tell us where you are, and we'll be in touch.",
+    "contact.f1": "Institution",
+    "contact.f2": "Contact",
+    "contact.f3": "Email",
+    "contact.f4": "Location",
+    "contact.f5": "Message",
+    "contact.submit": "Send enquiry",
+    "contact.thanks": "Thank you — we'll be in touch.",
+
+    "foot.tag": "Smart hygiene. Responsible design. For a world that cannot spare another drop.",
+    "foot.c1": "Product",
+    "foot.c2": "Company",
+    "foot.c3": "Legal",
+    "foot.manifesto": "Manifesto",
+    "foot.press": "Press",
+    "foot.careers": "Careers",
+    "foot.contact": "Contact",
+    "foot.privacy": "Privacy",
+    "foot.terms": "Terms",
+    "foot.patents": "Patents",
+    "foot.copy": "© 2026 Aura Hygiene Ltd. Patent publication US 2024/0026663 A1. London, United Kingdom."
+  },
+
+  es: {
+    "nav.product": "Producto",
+    "nav.tech": "Tecnología",
+    "nav.impact": "Impacto",
+    "nav.hygiene": "Higiene",
+    "nav.specs": "Especificaciones",
+    "nav.cta": "Solicitar información",
+
+    "hero.eyebrow": "Presentamos AURA",
+    "hero.headline": "El lavado de manos, reinventado.",
+    "hero.sub": "Una cavidad abierta. Agua atomizada y jabón común, dirigidos con precisión a tus manos. Un lavado completo de cinco pasos en menos de treinta segundos, con una fracción del agua.",
+    "hero.cta": "Solicitar información",
+    "hero.cta2": "Descubre cómo funciona",
+
+    "manifesto.eyebrow": "Por qué existe AURA",
+    "manifesto.title": "Un mundo con escasez de agua no puede permitirse desperdiciarla.",
+    "manifesto.body": "Una cuarta parte del planeta vive bajo estrés hídrico. Un grifo convencional desperdicia hasta el noventa por ciento del agua que dispensa. Y noventa y siete de cada cien personas siguen lavándose las manos incorrectamente. AURA fue diseñada para el mundo que habitamos — y para el que se aproxima.",
+    "manifesto.stat1": "del planeta vive bajo estrés hídrico alto",
+    "manifesto.stat2": "del agua del grifo nunca toca la mano",
+    "manifesto.stat3": "se lavan las manos como recomiendan las autoridades sanitarias",
+
+    "product.eyebrow": "El producto",
+    "product.title": "Diseñado en torno a la mano. No al grifo.",
+    "product.body": "AURA elimina por completo el grifo. Dos dispensadores esbeltos descienden por la cavidad a ambos lados de tus manos, atomizando agua y jabón comunes solo donde encuentran piel. El resultado es un guante perfecto de cobertura — ambas manos, ambas caras, simultáneamente — sin una gota desperdiciada.",
+    "product.f1.title": "Cavidad abierta",
+    "product.f1.body": "Espacio para ambas manos, movimiento libre y el frotado que los CDC recomiendan.",
+    "product.f2.title": "Dispensadores de precisión dobles",
+    "product.f2.body": "Dos rieles verticales con boquillas atomizadoras. Siguen a la mano, y no al revés.",
+    "product.f3.title": "Sensores de visión artificial",
+    "product.f3.body": "Ubicación, orientación y tamaño de las manos mapeados en 3D, en tiempo real.",
+    "product.f4.title": "Secado con filtro HEPA",
+    "product.f4.body": "Aire cálido y limpio en la entrada de la cavidad. Sin cruzar la sala hasta un secador aparte.",
+
+    "tech.eyebrow": "Tecnología",
+    "tech.title": "Inteligencia silenciosa.",
+    "tech.body": "Cada elemento de AURA se detecta, se considera y se entrega de forma automática. Nunca tocas una superficie. Nunca piensas en la secuencia.",
+    "tech.c1.title": "Targeting de precisión",
+    "tech.c1.body": "Los sensores de visión artificial cartografían tus manos cincuenta veces por segundo. Solo se activan las boquillas cuyo rocío encontrará piel. El resto permanece en silencio. El agua sigue a la mano, y no al revés.",
+    "tech.c2.title": "Gestos y voz, sin contacto",
+    "tech.c2.body": "Alarga el enjuague con un gesto. Solicita un prelavado intensivo con la voz. AURA responde sin una sola superficie tocada.",
+    "tech.c3.title": "Una secuencia conforme a los CDC, siempre",
+    "tech.c3.body": "Mojar. Enjabonar. Frotar. Enjuagar. Secar. En el orden correcto, con la duración correcta, sin que el usuario tenga que pensar en los cinco pasos.",
+    "tech.c4.title": "Jabón común. Sin antimicrobianos.",
+    "tech.c4.body": "Los lavados antimicrobianos favorecen la resistencia bacteriana. AURA utiliza únicamente lo que recomiendan los CDC, la FDA y la OMS — jabón y agua.",
+
+    "impact.eyebrow": "Impacto",
+    "impact.title": "Menos agua. Menos jabón. Más lavados.",
+    "impact.body": "Como AURA rocía solo donde hay piel, cada lavado usa una fracción de lo que consumiría un grifo abierto. Instalada en un hospital, un aeropuerto o una escuela, esa diferencia se multiplica en millones de litros — cada año.",
+    "impact.s1": "Hasta esa cantidad menos de agua, por lavado",
+    "impact.s2": "Hasta esa cantidad menos de jabón, por lavado",
+    "impact.s3": "Lavados completos por litro de agua",
+    "impact.s4": "De agentes antimicrobianos por lavado",
+
+    "hygiene.eyebrow": "Para entornos clínicos",
+    "hygiene.title": "Grado clínico, desde el primer gesto hasta el último.",
+    "hygiene.p1": "Sin mango, sin grifo, sin pantalla compartida. Cada interacción es sin contacto — desde el momento en que el usuario se aproxima hasta que retira las manos ya secas.",
+    "hygiene.p2": "Los costados abiertos de la cavidad permiten que el aire circule y mantengan las superficies secas, inhibiendo el crecimiento de moho y patógenos. Un sistema HEPA integrado purifica el aire de la sala, y un back-end inalámbrico avisa al personal en cuanto escasean los consumibles.",
+    "hygiene.b1": "Totalmente sin contacto, de la aproximación al secado.",
+    "hygiene.b2": "Purificación de aire HEPA integrada en la carcasa.",
+    "hygiene.b3": "Consumibles autosupervisados — jabón, filtro — con alertas inalámbricas.",
+    "hygiene.b4": "Libre de antimicrobianos por diseño — alineado con CDC, FDA y OMS.",
+    "hygiene.b5": "Control por voz y gestos — accesible para personas con discapacidad visual.",
+
+    "specs.eyebrow": "Los detalles",
+    "specs.title": "Especificaciones.",
+    "specs.k1": "Altura",
+    "specs.k2": "Ancho",
+    "specs.k3": "Profundidad",
+    "specs.k4": "Profundidad de cavidad",
+    "specs.k5": "Agua, lavado estándar",
+    "specs.v5": "0,4 L (típ.)",
+    "specs.k6": "Jabón, lavado estándar",
+    "specs.v6": "0,6 ml (típ.)",
+    "specs.k7": "Alimentación",
+    "specs.k8": "Conectividad",
+    "specs.v8": "Wi-Fi, Ethernet",
+    "specs.k9": "Materiales",
+    "specs.v9": "Aluminio reciclado; cavidad en polímero antibacteriano",
+    "specs.k10": "Acabados",
+    "specs.v10": "Marfil mate · Grafito cepillado · Cobre",
+    "specs.k11": "Certificaciones (previstas)",
+
+    "contact.eyebrow": "Solicitar información",
+    "contact.title": "Lleva AURA a tu institución.",
+    "contact.body": "Trabajamos con hospitales, aeropuertos, grupos hoteleros e instituciones públicas dispuestos a repensar el lavado de manos. Dinos dónde estás y nos pondremos en contacto.",
+    "contact.f1": "Institución",
+    "contact.f2": "Contacto",
+    "contact.f3": "Correo electrónico",
+    "contact.f4": "Ubicación",
+    "contact.f5": "Mensaje",
+    "contact.submit": "Enviar solicitud",
+    "contact.thanks": "Gracias — nos pondremos en contacto.",
+
+    "foot.tag": "Higiene inteligente. Diseño responsable. Para un mundo que no puede perder una gota más.",
+    "foot.c1": "Producto",
+    "foot.c2": "Empresa",
+    "foot.c3": "Legal",
+    "foot.manifesto": "Manifiesto",
+    "foot.press": "Prensa",
+    "foot.careers": "Empleo",
+    "foot.contact": "Contacto",
+    "foot.privacy": "Privacidad",
+    "foot.terms": "Términos",
+    "foot.patents": "Patentes",
+    "foot.copy": "© 2026 Aura Hygiene Ltd. Publicación de patente US 2024/0026663 A1. Londres, Reino Unido."
+  },
+
+  ar: {
+    "nav.product": "المنتج",
+    "nav.tech": "التقنية",
+    "nav.impact": "الأثر",
+    "nav.hygiene": "النظافة",
+    "nav.specs": "المواصفات",
+    "nav.cta": "تواصل معنا",
+
+    "hero.eyebrow": "نُقدِّم أورا",
+    "hero.headline": "غسْل اليدين، بتصوُّرٍ جديد.",
+    "hero.sub": "تجويفٌ مفتوح. ماءٌ مُبَخَّر وصابونٌ عاديّ، يُوجَّهان بدقّة إلى يديك. دورة غَسلٍ كاملة من خمس خطوات في أقلَّ من ثلاثين ثانية، بجزءٍ يسير من الماء.",
+    "hero.cta": "تواصل معنا",
+    "hero.cta2": "اكتشف طريقة العمل",
+
+    "manifesto.eyebrow": "لماذا أورا",
+    "manifesto.title": "عالمٌ يشحّ فيه الماء لا يمكنه تبديده.",
+    "manifesto.body": "يعيش ربع سكّان الأرض تحت إجهادٍ مائيّ. يُهدر الصنبور التقليدي حتّى تسعين بالمئة ممّا يُخرجه. وتسعة وتسعون من كلّ مئة شخص ما زالوا يغسلون أيديهم بطريقةٍ خاطئة. صُمِّمت أورا للعالم كما هو — وكما سيغدو.",
+    "manifesto.stat1": "من سكّان الأرض تحت إجهادٍ مائيّ مرتفع",
+    "manifesto.stat2": "من ماء الصنبور لا يُلامِس اليد",
+    "manifesto.stat3": "يغسلون أيديهم وَفقَ توصيات الجهات الصحّية",
+
+    "product.eyebrow": "المنتج",
+    "product.title": "مُصمَّم حول اليد، لا حول الصنبور.",
+    "product.body": "تستغني أورا عن الصنبور تمامًا. يَنزل موزِّعان رشيقان عبر التجويف على جانبَي اليدين، يَبُثّان الماءَ والصابون العاديَّين فقط حيث توجد البشرة. فتُحصَّل تغطيةٌ كاملة كقُفّازٍ مُحكَم — على كلتا اليدين ومن الوجهين معًا — دون قطرةٍ مُهدَرة.",
+    "product.f1.title": "تجويف مفتوح",
+    "product.f1.body": "مُتَّسَع لكلتا اليدين، وحركتهما، وفَركهما كما توصي مراكز السيطرة على الأمراض.",
+    "product.f2.title": "موزِّعا دقّة مزدوجان",
+    "product.f2.body": "مزلاقان عموديّان يحملان مصفوفات من البخّاخات الدقيقة، يتبعان اليد لا العكس.",
+    "product.f3.title": "مستشعِرات رؤية آليّة",
+    "product.f3.body": "موقع اليد واتّجاهها وحجمها في ثلاثة أبعاد، لحظةً بلحظة.",
+    "product.f4.title": "تجفيف بمرشِّح HEPA",
+    "product.f4.body": "هواء دافئ نقيّ عند مدخل التجويف، دون الحاجة إلى محطّة تجفيف ثانية.",
+
+    "tech.eyebrow": "التقنية",
+    "tech.title": "ذكاءٌ هادئ.",
+    "tech.body": "كلّ عنصر في أورا يُستشعَر ويُقدَّر ويُقدَّم تلقائيًّا. لا تلمس سطحًا. ولا تُفكِّر في التسلسل.",
+    "tech.c1.title": "توجيه دقيق",
+    "tech.c1.body": "تُخطِّط مستشعِرات الرؤية يديك خمسين مرّة في الثانية. لا يُفعَّل سوى البخّاخات التي سيُلامس رذاذها الجلد، ويصمت ما سواها. يسير الماء خلف اليد، لا العكس.",
+    "tech.c2.title": "إيماءات وصوت، بلا لمس",
+    "tech.c2.body": "مدِّد الشَّطف بإيماءة. اطلب غسلًا أوَّليًّا قويًّا بصوتك. تستجيب أورا دون لمس سطحٍ واحد.",
+    "tech.c3.title": "تسلسلٌ مُطابق لتوصيات CDC في كلّ مرّة",
+    "tech.c3.body": "تَبليل. صابون. فَرك. شَطف. تجفيف. بالترتيب الصحيح، وللمدّة الصحيحة، دون أن يحتاج المستخدِم إلى التفكير في الخطوات الخمس.",
+    "tech.c4.title": "صابون عاديّ. بلا مُضادّات ميكروبيّة.",
+    "tech.c4.body": "المُضادّات الميكروبيّة تُنشئ بكتيريا مُقاومة. تعتمد أورا فقط على ما تتّفق عليه CDC وFDA ومنظّمة الصحّة العالميّة — ماء وصابون.",
+
+    "impact.eyebrow": "الأثر",
+    "impact.title": "ماءٌ أقلّ، صابونٌ أقلّ، غَسلاتٌ أكثر.",
+    "impact.body": "لأنّ أورا ترشّ حيث توجد البشرة فقط، تستخدم كلّ غَسلة جزءًا يسيرًا ممّا يستهلكه الصنبور. وعند اعتمادها في مستشفى أو مطار أو مدرسة، يتراكم الفارق إلى ملايين اللترات سنويًّا.",
+    "impact.s1": "حتّى هذا القدر من الماء أقلّ لكلّ غَسلة",
+    "impact.s2": "حتّى هذا القدر من الصابون أقلّ لكلّ غَسلة",
+    "impact.s3": "غَسلة كاملة لكلّ لتر من الماء",
+    "impact.s4": "من المُضادّات الميكروبيّة في كلّ غَسلة",
+
+    "hygiene.eyebrow": "للبيئات السريريّة",
+    "hygiene.title": "بمعايير المستشفيات، من أوّل إيماءة إلى آخرها.",
+    "hygiene.p1": "لا مقبض، لا صنبور، لا شاشة مُشترَكة. كلّ تفاعُل بلا لمس — من لحظة اقتراب المستخدِم من المحطّة إلى لحظة خروج يديه جافَّتين.",
+    "hygiene.p2": "جوانب التجويف المفتوحة تُتيح دوران الهواء وتُبقي الأسطح جافّة، فتُثبِّط نموّ العفن ومسبِّبات الأمراض. تُنقّي HEPA المُدمَجة الهواءَ حول الجهاز، ويُنبِّه نظامٌ لاسلكي فريقَ الصيانة فور نَفاد المُستهلكات.",
+    "hygiene.b1": "بلا لمسٍ تمامًا — من الاقتراب إلى التجفيف.",
+    "hygiene.b2": "تنقية هواء HEPA مُدمَجة داخل الهيكل.",
+    "hygiene.b3": "مُستهلكات ذاتيّة المراقبة — الصابون والمرشِّح — مع تنبيهات لاسلكيّة.",
+    "hygiene.b4": "خالٍ من المُضادّات الميكروبيّة بتصميمه — مُطابق لتوصيات CDC وFDA ومنظّمة الصحّة العالميّة.",
+    "hygiene.b5": "تحكُّم بالصوت والإيماءة — مُتاح لذوي الإعاقة البصريّة.",
+
+    "specs.eyebrow": "التفاصيل",
+    "specs.title": "المواصفات.",
+    "specs.k1": "الارتفاع",
+    "specs.k2": "العرض",
+    "specs.k3": "العمق",
+    "specs.k4": "عمق التجويف",
+    "specs.k5": "الماء، غَسلة قياسيّة",
+    "specs.v5": "0.4 لتر (تقريبًا)",
+    "specs.k6": "الصابون، غَسلة قياسيّة",
+    "specs.v6": "0.6 مل (تقريبًا)",
+    "specs.k7": "الطاقة",
+    "specs.k8": "الاتّصال",
+    "specs.v8": "واي-فاي، إيثرنت",
+    "specs.k9": "المواد",
+    "specs.v9": "ألومنيوم مُعاد تدويره؛ تجويف من بوليمر مضادّ للبكتيريا",
+    "specs.k10": "التشطيبات",
+    "specs.v10": "عاجيّ مطفأ · جرافيت مصقول · نُحاسيّ",
+    "specs.k11": "الشهادات (مُخطَّطة)",
+
+    "contact.eyebrow": "تواصل معنا",
+    "contact.title": "أحضِر أورا إلى مؤسّستك.",
+    "contact.body": "نعمل مع المستشفيات والمطارات ومجموعات الفنادق والمؤسّسات العامّة المستعدّة لإعادة التفكير في غَسل اليدين. أخبِرنا بموقعك وسنتواصل معك.",
+    "contact.f1": "المؤسّسة",
+    "contact.f2": "جهة الاتّصال",
+    "contact.f3": "البريد الإلكتروني",
+    "contact.f4": "الموقع",
+    "contact.f5": "الرسالة",
+    "contact.submit": "إرسال الطلب",
+    "contact.thanks": "شكرًا — سنتواصل معك قريبًا.",
+
+    "foot.tag": "نظافةٌ ذكيّة. تصميمٌ مسؤول. لعالَمٍ لا يحتمل فقدان قطرةٍ أخرى.",
+    "foot.c1": "المنتج",
+    "foot.c2": "الشركة",
+    "foot.c3": "المعلومات القانونيّة",
+    "foot.manifesto": "بيان المُهمّة",
+    "foot.press": "الصحافة",
+    "foot.careers": "الوظائف",
+    "foot.contact": "تواصل",
+    "foot.privacy": "الخصوصيّة",
+    "foot.terms": "الشروط",
+    "foot.patents": "براءات الاختراع",
+    "foot.copy": "© 2026 Aura Hygiene Ltd. منشور براءة اختراع US 2024/0026663 A1. لندن، المملكة المتّحدة."
+  }
+};
+
+function applyLang(lang) {
+  const dict = I18N[lang];
+  if (!dict) return;
+  document.documentElement.setAttribute('lang', lang);
+  document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (dict[key]) el.textContent = dict[key];
+  });
+
+  window.__aura_submit_msg = dict['contact.thanks'];
+
+  document.querySelectorAll('.lang-switch button').forEach(b => {
+    b.classList.toggle('active', b.dataset.lang === lang);
+  });
+
+  const titles = {
+    en: 'AURA — The handwash, reimagined',
+    es: 'AURA — El lavado de manos, reinventado',
+    ar: 'أورا — غسْل اليدين، بتصوُّرٍ جديد'
+  };
+  document.title = titles[lang] || titles.en;
+
+  try { localStorage.setItem('aura-lang', lang); } catch (e) {}
+}
+
+document.querySelectorAll('.lang-switch button').forEach(b => {
+  b.addEventListener('click', () => applyLang(b.dataset.lang));
+});
+
+// init from storage / browser
+(function initLang() {
+  let saved = null;
+  try { saved = localStorage.getItem('aura-lang'); } catch (e) {}
+  if (saved && I18N[saved]) { applyLang(saved); return; }
+  const nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  if (I18N[nav]) applyLang(nav);
+  else applyLang('en');
+})();
+
+// =============== Nav scrolled state ===============
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// =============== Reveal on scroll ===============
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// =============== Counter animation ===============
+const counterIO = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    const to = parseInt(el.dataset.counter || '0', 10);
+    const dur = 1400;
+    const start = performance.now();
+    function step(t) {
+      const p = Math.min(1, (t - start) / dur);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(to * eased);
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+    counterIO.unobserve(el);
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('[data-counter]').forEach(el => counterIO.observe(el));
+
+// =============== Smooth anchor scroll ===============
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', ev => {
+    const id = a.getAttribute('href').slice(1);
+    if (!id) return;
+    const t = document.getElementById(id);
+    if (!t) return;
+    ev.preventDefault();
+    t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+
+// =============== Cursor dot (desktop only) ===============
+const dot = document.getElementById('cursorDot');
+window.addEventListener('mousemove', e => {
+  dot.style.transform = `translate(${e.clientX}px, ${e.clientY}px) translate(-50%, -50%)`;
+});
+// expand over interactive
+document.querySelectorAll('a, button').forEach(el => {
+  el.addEventListener('mouseenter', () => { dot.style.width = '28px'; dot.style.height = '28px'; dot.style.opacity = '.35'; });
+  el.addEventListener('mouseleave', () => { dot.style.width = '8px'; dot.style.height = '8px'; dot.style.opacity = '.9'; });
+});
+</script>
+
+</body>
+</html>

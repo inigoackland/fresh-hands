@@ -1,0 +1,143 @@
+US 2024/0026663 Al
+
+be used in combination with the atomising nozzles to
+provide a quicker and more powerful boost to the washing
+process (if required). This acts as a wide and thin pressurised
+jet of water that can sheer debris off the hands. Having two
+parallel water blades/sheets has an additional benefit in that
+both the front and back of the forearms, wrists, or hands can
+have debris rapidly removed at the same time, and with
+reduced hand movement required. It can also avoid the need
+to rub the debris off directly with the hands, which often
+involves spreading the debris further over the hands before
+it is removed.
+
+[0135] The angle of the water blade could be pivotable in
+a similar manner to the water atomising nozzles 315. A water
+blade may be more effective than water dispensed from
+nozzles for removing debris, heavy soiling, or soap from
+hands, and the actuation of the water blade can be incorpo-
+rated into the washing processes either by user selection or
+automatically.
+
+[0136] A hand dryer air outlet 430 (which may comprise
+multiple outlet apertures) may be provided to produce an air
+sheet to dry the user’s hands on removal of the hands from
+the cavity 900.
+
+[0137] Washing Process with Sensor Control Detail;
+Directional Control
+
+[0138] The computer vision sensor unit 110 or other
+optical sensors situated around the display screen 100 detect
+when a user approaches the device and can activate the
+device to modify the screen contents, which may change
+according to user characteristics such as the approaching
+individual’s height or other characteristics (such as sex or
+estimated age); the display screen options and output could
+also be customised according to these sensed parameters,
+both in terms of what options are provided, and the manner
+and position of where the information is placed on the
+display.
+
+[0139] The device’s display screen can present the user
+with the option of customising their wash. If the user ignores
+this and inserts their hands into the device’s cavity, sensors
+500 near the cavity entrance 910 will detect the insertion of
+the hands into the cavity 900. A pre-set delay affords the user
+enough time to adjust the position of their hands to a level
+that corresponds with where the liquids will start to be
+released from so that the user can determine how high up
+their hand and/or wrist they wish the wash to commence
+from. A warning that the water and soap application stage is
+about to begin may be given. The moving units will then
+move down the cavity, releasing water and then soap.
+[0140] The sensors 500 output data to the control unit 600
+and via that to the CPU 150. Ifthe user wishes to modify this
+initial stage, for instance by applying extra soap or opting for
+a water sheet to dislodge superficial debris from the hands,
+they may be able to do so via gesture control from within the
+hand cavity or via voice command, or via the user changing
+the proximity of their hands from the various sensors 500,
+and their change of position and speed of change, in order
+to match the user’s hand movements to a gesture in a similar
+way to the gesture recognition carried out by the CPU 150
+on the output of the computer vision sensor unit 110.
+[0141] In one embodiment sensors on the moving unit or
+elsewhere within the cavity will detect whether each indi-
+vidual nozzle’s spray trajectory will make sufficient contact
+with the user’s hands. When the user’s hands are placed
+within the cavity, sensors within the cavity identify the
+location and orientation of the hands in real-time. The CPU
+
+Jan, 25, 2024
+
+is pre-programmed to recognise the angles at which the
+water atomising nozzles 315 and soap spraying nozzles 325
+will disperse their respective sprays and to make adjust-
+ments to its calculations of the angle of dispersion that
+would occur with any variation of the pressure of the liquid
+flowing through the nozzles. By mapping the position of
+where the hands are located within the hand cavity, the CPU
+can determine whether the spray trajectory of each nozzle
+will result in sufficient water or soap contact with the user’s
+hands. Accordingly, only those nozzles whose spray will
+make suflicient contact with a hand will release liquid, thus
+reducing needless waste of soap and water. If someone is
+washing only one hand, fewer nozzles could be activated,
+saving resources. The activation and deactivation of specific
+nozzles can be enabled by using nozzles with automated
+valves which can be controlled by the CPU. The movement
+of the moving unit 300 itself may also be modified to
+optimise the application of water and/or soap to the user’s
+hands.
+
+[0142] In another embodiment, sensors within the cavity
+will enable nozzles whose spray would otherwise not make
+sufficient contact with the hand to automatically adjust their
+angle so as to ensure that the soap and water released from
+them makes sufficient contact with the user’s hands. Each
+nozzle may be attached to the soap and water outlets by a
+pivoting coupler that is powered by an electric motor, with
+the nozzle’s angle of pivot controlled by the CPU. The CPU
+calculates the direction that each nozzle will need to move
+based upon the location of the hands within the cavity (as
+determined by sensors within the cavity) in order to optimise
+the hands’ spray coverage and reduce unnecessary excess
+overshoot of liquid soap and water into the cavity. It does
+this by calculating the projected angle of the fluid’s disper-
+sion in relation to the positioning of the nozzles relative to
+the hands and calculating the necessary adjustments to the
+nozzles’ angles of direction to increase the relative quantity
+of liquid soap and water that will make contact with the
+hands. Additionally or alternatively, the nozzle could rotate
+or oscillate.
+
+[0143] Although this water and soap conserving mecha-
+nism is useful in models designed to accommodate a single
+user at a time, in terms of resource optimisation, this is of
+particularly high importance in multiuser variants of this
+invention.
+
+[0144] Referring to FIGS. 5 and 6, the sensors 500 within
+the cavity will detect when the water and soap sprays pass
+the end of the fingertips, and the nozzles will cease to release
+liquid. The moving units may then return to their initial
+starting position 550 (behind the lips at the top of the cavity
+900 entrance) and a warning given to alert the user how
+much time remains for the soap rubbing stage of the washing
+process. The hands may be rubbed together either inside the
+hand cavity or above it, according to the user’s preference.
+The duration of the rubbing stage may be able to be altered
+by gesture control from within the device or above the
+device’s cavity, or by voice command. When the alert for the
+end of the rubbing stage is given, the user may prolong the
+tubbing stage by continuing to rub their hands together.
+When this alert is given, if the user’s hands are above the
+cavity, they may be informed that they should place their
+hands at the correct level within the hand cavity, so as to
+receive water during the rinsing stage.
+
+[0145] Once a sensor detects the hands are sufficiently
+within the hand cavity, the user is notified that the water
+

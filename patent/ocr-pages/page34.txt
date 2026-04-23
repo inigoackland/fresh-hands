@@ -1,0 +1,155 @@
+US 2024/0026663 Al
+
+delivering more than one wash process, the sensors include
+a microphone, and the processors can parse and distinguish
+a user’s voice commands to determine the particular wash
+process.
+[0384] A0022. A handwashing device according to any of
+the above points wherein the dispenser is capable of deliv-
+ering more than one wash process, the particular wash
+process being determined by the gestures of the user, and the
+data from the sensors being used to generate or modify
+content for display on the display screen.
+[0385] A0023. A handwashing device according to any of
+the above points wherein the sensor data includes physical
+characteristics such as height, hand size.
+[0386] A0024. A handwashing device according to any of
+the above points wherein the sensor data includes hand
+movement in cavity.
+[0387] A0025. A handwashing device according to any of
+the above points wherein the dispenser is capable of deliv-
+ering more than one wash process, the processors capable of
+storing use data, and to modify the wash process on the basis
+of stored use data.
+[0388] A0026. A handwashing device according to any of
+the above points wherein there is included an air purifier, the
+sensors and processors, capable of determining the air
+quality of the handwashing device’s environment and actu-
+ating the air purified when an air quality threshold is passed.
+[0389] A0027. A handwashing device according to any of
+the above points wherein the display screen includes a
+mirrored surface.
+[0390] A0028. A handwashing device according to any of
+the above points wherein the wash processes may be varied
+to include variations of length of wash, water temperature
+and water pressure.
+[0391] A0029. A handwashing device according to any of
+the above points wherein the display screen is touch-sensi-
+tive, and the processors can distinguish inputs to determine
+the particular wash process.
+[0392] A0030. A handwashing device according to any of
+the above points wherein the display screen may be operated
+in a touch-free manner, and the processors can distinguish
+inputs to determine the particular wash process.
+[0393] A0031. A handwashing device according to any of
+the above points wherein the display screen is separate to the
+handwashing device but in communication with the proces-
+sors.
+[0394] A0032. A handwashing device according to any of
+the above points wherein the cavity includes a front wall,
+and side walls, the front wall extending upwards beyond the
+upper edge of the side walls.
+[0395] A0033. A handwashing device according to any of
+the above points wherein the side walls are transparent.
+[0396] A0034. A handwashing device according to any of
+the above points wherein the front wall is transparent.
+[0397] A0035. A handwashing device according to any of
+the above points wherein the front wall is illuminated.
+[0398] A0036. A handwashing device according to any of
+the above points wherein the processor is capable of facial
+or voice recognition and this is used to allow servicing,
+maintenance and access control to be performed.
+
+1. A smart handwashing device comprising:
+
+a handwashing cavity large enough to allow freedom of
+
+hand movement and the rubbing of both hands together
+within it;
+
+Jan, 25, 2024
+
+a dispenser with nozzles, for distributing water and soap,
+are in communication with a CPU;
+
+sensors which are capable of determining the real time
+location of the hands within the cavity,
+
+wherein the CPU uses the sensed data of the hands’
+location in real time to determine which nozzles should
+be activated to release fluid onto the hands, and/or
+
+the direction or trajectory of the nozzles’ fluid release,
+
+such that the trajectory of fluid released makes contact
+with the hands based on the location of each nozzle
+within the cavity in relation to the detected location of
+the hands within the cavity;
+
+wherein the device is further characterised by the CPU
+directing an automated sequence of targeted water and
+soap release, with the soap and water’s targeted appli-
+cation further characterised by the lack of need for
+specific hand placement/location within the cavity to
+receive any of the separately dispensed fluids, and with
+the nozzles targeted application of spray being directed
+to both sides of both hands simultaneously.
+
+2. A smart handwashing device of claim 1 wherein the
+
+sensors situated on at least two opposing walls of the cavity.
+
+3. A smart handwashing device of claim 1 wherein the
+nozzles are situated on at least two opposing walls within the
+cavity.
+
+4. A smart handwashing device of claim 1 wherein the
+location of the hands within the cavity is determined by
+triangulation measurement of optical or lidar sensors, with
+these sensors relaying the sensed data to the CPU.
+
+5. A smart handwashing device of claim 1 wherein the
+dispenser delivers an automated sequence of water release,
+and separately of soap (or water and soap) release, with the
+soap and water’s targeted application further characterised
+by the lack of need for specific hand placement/location
+within the cavity to receive any of the separately dispensed.
+fluids, and with the nozzles targeted application of spray
+being directed to both sides of both hands simultaneously.
+
+6. A smart handwashing device of claim 1 wherein the
+sides of the cavity are at least partially open sides.
+
+7. A smart handwashing device of claim 1 wherein the
+dispenser is capable of delivering more than one wash
+process, the processors capable of storing use data, and to
+modify the wash process on the basis of stored use data.
+
+8. A smart handwashing device of claim 1 wherein there
+is included a gesture detection system capable of analysing
+hand movements and assigning an instruction from the hand
+movements,
+
+a washing control system which accepts the assigned
+instructions from the gesture control system, and ini-
+tiates or controls the initiation, duration and cessation
+of operation of water and/or soap dispensation on the
+basis of the assigned instructions
+
+and the dispenser is capable of delivering more than one
+wash process to both sides of the hands simultaneously,
+the particular wash process being determined by ges-
+tures of the user.
+
+9. A smart handwashing device of claim 1 wherein there
+
+is included a gesture database.
+
+10. A smart handwashing device of claim 1 wherein there
+is included at least one camera located above the cavity.
+
+11. A smart handwashing device of claim 1 wherein the
+nozzles comprise parallel thin, elongated slots, for distrib-
+uting water and soap where pressurised water is released as
+a water blade for shearing off debris and rinsing.
+

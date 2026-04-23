@@ -1,0 +1,130 @@
+Patent Application Publication Jan. 25, 2024 Sheet 13 of 14 US 2024/0026663 Al
+
+ 
+
+Non-touch gesture control
+
+is enabled pF 580
+
+ 
+
+ 
+
+ 
+
+ 
+
+Hand shape, size, motion, and trajectory of motion j}g¢———__
+detected by sensors are analysed by the CPU  }«¢—
+
+581 —/
+hand gesture or
+
+motion detected is recognised as
+closely correlating with a gesture
+data set stored in the
+device's memory
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+   
+     
+    
+   
+   
+  
+ 
+   
+    
+ 
+   
+ 
+  
+
+   
+
+ 
+
+582
+
+583
+
+  
+  
+
+non-touch gesture
+is identified as one that can modify
+the wash characteristics, regardless of where
+the gesture is preformed in relation
+to the display
+
+    
+
+585
+
+  
+ 
+  
+ 
+
+location of
+he gesture performed
+in 3D space is identified as
+sufficiently correlating with where
+information, controllable by
+that gesture, is located
+on the display
+
+ 
+
+The device's wash sequence
+and/or characteristics are
+584~-—1_ modified to accomodate the
+command indicated by the
+non-touch gesture identified
+
+ 
+
+No
+
+      
+ 
+
+ 
+
+ 
+
+ 
+
+586
+
+  
+     
+
+non-touch gesture
+control modifications
+
+ 
+
+Yes
+
+ 
+
+The user's hands are inserted into the
+hand cavity once desired modifications }> ~—— 587
+are made and the hand wash begins
+
+ 
+
+ 
+
+ 
+
+Fig. 13
+

@@ -1,0 +1,146 @@
+US 2024/0026663 Al
+
+more effective hand washing by speeding up the application
+of water and soap without skipping or altering the CDC’s
+recommended sequence.
+
+[0097] The atomising nozzles allow for a finer and more
+even coating of soap across the hands, than is achievable
+with normal applications of soap on the hands’ surface
+during hand washing, particularly given the relatively high
+viscosity of soap.
+
+[0098] This reduces the amount of soap required to
+achieve full hand coverage and effective hand washing.
+[0099] When the hands have been inserted into the device,
+with the fingers pointing down (towards the base of the
+cavity), the position, orientation and location of the hands
+are determined. The CPU will activate adjustments to the
+angle of the appropriate nozzles such that any trajectory of
+flow from any activated nozzle will reach the hand. The
+nozzles will be activated to direct the flow of water, and soap
+at the dorsum and palm of the hand, down along the thumb,
+and down the fingers. Since the thumb naturally juts out at
+an approximately 45 degree angle from the main body of the
+hand, a nozzle targeting the thumb (with fluid) would have
+to follow along the angle of the thumb rather than moving
+in the same downward direction as the more vertically
+positioned fingers. Due to the hands’ natural shape, and the
+potential for large gaps between fingers when the fingers are
+abducted, non-targeted spray would result in a lot of soap
+and water waste to achieve full hand surface coverage.
+[0100] This targeted spray would not be possible if the
+soap and water were released from a faucet outside the
+cavity. It also would not be possible using a simple prox-
+imity sensor, as is customarily used in relation to handwash-
+ing release activations, and would be far more difficult to
+achieve in a small single-handed cavity given the proximity
+of the hands to all walls of the cavity.
+
+[0101] Air outlets for drying the hands could also be
+positioned on this moving unit (this is not shown), instead of
+at the entrance 910 to the inside of the housing of the device.
+Alternatively, water and soap outlets could be provided from
+a plurality of nozzles on the front and/or back walls instead.
+[0102] A motorised pulley or trolley 330 is used to move
+the moving unit 300 up and down within the housing.
+[0103] Sensors 500 within the hand cavity 900 continu-
+ously detect the location of the hands wherever they are
+situated within the cavity 900; ideally, the sensors also
+determine the orientation and movements of the hands in
+order to deliver targeted spray, and to detect gestures made
+in the cavity. One or a plurality of sensors may also be
+located on the moving unit. The sensors detect an object’s
+proximity, and provide an accurate real-time assessment of
+the area of the hands to be sprayed with soap and/or water.
+This means that the nozzles can target the actual hand and
+automatically accommodate the hand size of a user without
+requiring any delay to the wash process or prior knowledge
+of the identity of the user.
+
+[0104] The fluid (soap and water) dispensing nozzles have
+the ability, via sensors, to precision-target the hands, wrists
+and forearms to achieve a hand-glove printing effect. This
+allows full hand coverage with soap and water which can be
+achieved without restricting the hand movements but also
+avoids spraying areas in the cavity where the user’s hands
+are not located which reduces soap and water waste.
+[0105] The smart precision-targeting (of the nozzles) cus-
+tomises where the fluid is sprayed at each stage of the hand
+washing process, (by altering features such as the trajectory,
+
+Jan, 25, 2024
+
+angle and volume of fluid dispensed) to ensure that the
+dispersion area where the fluid is dispensed corresponds
+with the real-time location, orientation, size and shape of the
+hands within the cavity space, whilst avoiding spraying
+areas where the hands are not located within the cavity.
+[0106] The nozzles which are sited on opposing sides of
+the cavity walls, release their targeted sprays on both sides
+of the hands such that both hands are fully covered simul-
+taneously, regardless of where, or how far apart the hands
+are situated from one another within the cavity, and without
+spraying areas where those hands are not located.
+
+[0107] Referring also to FIGS. 5 and 6, to wash a user’s
+hands, the moving unit 300 travels down the trolley 330
+while water and soap are dispensed by water atomising
+nozzles 315 and soap spraying nozzles 325 respectively,
+particular nozzles being activated corresponding to the loca-
+tion of the user’s hands.
+
+[0108] The speed of the moving units may be adjustable,
+together with the volume of soap and water delivered to
+various parts of the hands or arms, (e.g. if a user has very
+oily forearms, the moving units may move more slowly
+down the forearms).
+
+[0109] In this manner, the water and soap are dispensed in
+a targeted manner, using only the nozzles which are adjacent
+to the user’s hands, reducing the amount of water and soap
+used. This is particularly useful for an elongated multi-user
+hand washing variant of the system.
+
+[0110] Some or all of the water atomising nozzles 315 and
+soap spraying nozzles 325 could also be directionally alter-
+able, as determined by CPU so that the dispensed water
+and/or soap is better directed to the user’s hands. Soap is
+more viscous than plain water, however it is possible to
+deliver atomised soap by using appropriate nozzles and
+pressure. Slight increases in temperature can also be used to
+significantly reduce the viscosity of soap to facilitate its
+spraying.
+
+[0111] The detection of real time location (and orientation)
+of hands in the cavity allows the spray of only those areas
+where the hand is located, rather than whole cavity volume.
+Sensor detected information is relayed back to the CPU
+which determines which nozzles to release spray from and
+for how long.
+
+[0112] The nozzles are ideally atomising nozzles, which
+allows for a fine spray of soap.
+
+[0113] The location of the nozzles on both the front and
+rear walls of the cavity ensures that both sides of both hands
+are covered simultaneously, without the need for the user to
+rotate their hands in order to receive full hand coverage of
+the soap and the water.
+
+[0114] Whether through parallel moving units that directly
+travel down and up the cavity’s vertical axis passing over
+both sides of the hands, or nozzles that actively angle
+downwards from the cavity wall, this strategic targeting
+logic serves to print the soap onto both sides of both hands
+within sizable cavities in a resource-efficient manner.
+[0115] When water and soap has been sufliciently dis-
+pensed onto the user’s hands down to the fingertips, the
+water and soap flow ceases, and the downward movement of
+the moving unit 300 stops.
+
+[0116] The speed at which the moving unit 300 descends
+can be varied in order to apply more soap and water to a
+particular region of the user’s hands, and the flow of soap
+and water can be varied, both to adjust for the number of
+

@@ -1,0 +1,80 @@
+as) United States
+
+ 
+
+US 20240026663A1
+
+a2) Patent Application Publication (10) Pub. No.: US 2024/0026663 Al
+
+ 
+
+Ackland (43) Pub. Date: Jan. 25, 2024
+(54) HANDWASHING APPARATUS BO8B 3/02 (2006.01)
+BO8B 13/00 (2006.01)
+(71) Applicant: Inigo Ackland, London (GB) (52) US. Ch
+CPC veseereeeceee £03C 1/046 (2013.01); E03C 1/057
+
+(72) Inventor: Inigo Ackland, London (GB)
+
+(21) Appl. No:  18/248,414
+
+(22) PCT Filed: Oct. 11, 2021
+
+(86) PCT No.: PCT/GB2021/052627
+§ 371 ©),
+(2) Date: Apr. 10, 2023
+(30) Foreign Application Priority Data
+Oct. 9, 2020 (GB) wees 2016082.6
+Publication Classification
+(51) Int. Cl.
+E03C 1/046 (2006.01)
+E03C 1/05 (2006.01)
+|-—__100
+430
+325
+300
+200 —|_ >
+330-——
+930 —
+260—»_|
+
+ 
+
+965——~_|
+
+(2013.01); BOSB 3/022 (2013.01); BO8B 13/00
+(2013.01); BO8B 2203/0217 (2013.01); BOS8B
+2203/0264 (2013.01)
+
+(57) ABSTRACT
+
+The present system can also overcome the inability of
+current automatic hand washing machines to strategically
+target the hands according to the user’s specific needs, and
+allow the user to control functions, such as the pressure or
+speed, and duration of water flow, in a touch-free manner.
+The phrase ‘strategically target’, in the present specification,
+refers to the ability of the device to automatically detect the
+location of the hands and actively direct the spray at wher-
+ever the user’s hands are located within the device’s cavity,
+whilst actively avoiding spraying those areas within the
+cavity where the user’s hands are not located. This targeted
+spraying occurs with both the water spray and the plain
+liquid soap spray, even as the hands move freely within the
+cavity.
+
+910
+
+|— 430
+
+| —325
+
++—~ 300
+
++330
++920
+
+r~950
+
+ 
+

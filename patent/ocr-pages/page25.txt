@@ -1,0 +1,145 @@
+US 2024/0026663 Al
+
+[0168] The Input Means Ideally Comprise
+[0169] (1) proximity sensors to detect the presence,
+location, and/or proximity of the user’s hands to the
+sensor
+[0170] (2) a microphone to detect voice commands
+given by the user; alternatively or additionally, the
+movement of a user’s mouth may be detected by the
+computer vision sensor unit to ascertain user input (the
+recognition of a user’s mouth movements could be
+useful to separate the user’s instructions in a noisy
+environment)
+[0171] (3) an interactive display screen 100 which
+allows the user to select options, and
+[0172] (4) computer vision sensor unit 110, which ide-
+ally comprises several cameras and which can deter-
+mine the position, shape, and size of a user’s hands (and
+fingers), and by using a video capture can detect the
+change of motion of the user’s hands and fingers; as
+well as using hand movement, body movement could
+also be utilised.
+[0173] The display screen 100 and computer vision sensor
+unit 110 are ideally used in conjunction, so that the user can
+point to or move their hand or fingers near areas of the
+display screen 100 to select options without touching the
+screen. The display screen 100 could also include some
+proximity sensing capability, such as capacitive sensing, or
+less ideally touch sensitivity.
+[0174] Instructions could be given by the user by means of
+voice commands, or by selecting options from a touch
+screen. Ideally though, control by detecting the position of
+the user’s hands and fingers, and movements or gestures
+(ideally non-touch gestures) performed by the user, is used.
+[0175] The same input means can also be used for main-
+tenance; for example, a maintenance personnel could use
+voice recognition and voice control to open the handwashing
+device and to elicit information from it required for main-
+tenance.
+[0176] The handwashing device may be provided with the
+ability to process language, in order to recognise and inter-
+pret user language and in particular a user’s voice com-
+mands, and in turn responding to accommodate the user’s
+hand washing preferences.
+
+[0177] In some embodiments there may also be a machine
+specific voice command displayed on the screen that deac-
+tivates or activates voice control capacity when vocalised,
+(e.g. a random phrase such as ‘Hey Jupiter’ or ‘Hi Coco’).
+An extra security safeguard could be that the device deter-
+mines whether any recognised continued vocal communi-
+cations sufficiently match the initial voice recognised as
+commanding the device. For instance, if the tone or pitch is
+overly altered (or the sound made sufficiently reduced) it
+may not recognise the command as coming from the same
+user even when matching the user’s mouth motion with a
+command uttered.
+
+[0178] By means of audio communication, the device can
+respond to a user’s comments, by providing a wash sugges-
+tion customised according to what the device determines
+would be the most effective wash settings for that situation.
+For example, if the user states ‘my hands are really muddy’,
+the device might respond by suggesting ‘would you like a
+high pressured pre-wash?’, to which the user might reply
+‘yes, but I’d like it to be with warm water’. The device can
+then facilitate the user’s request.
+
+10
+
+Jan, 25, 2024
+
+[0179] This feature enables visually impaired people to be
+able to use the device almost as comprehensively as some-
+one who is not visually impaired. The device may also have
+the ability to translate in a variety of languages, which will
+be useful, for instance, in an airport where many languages
+are spoken. Via this touch-free logic, it may also be able to
+respond to sign-language communication.
+
+[0180] Gesture Control and Customisation
+
+[0181] As previously described the handwashing device
+101 includes a computer vision sensor unit 110 above the
+display screen 100. The computer vision sensor output is fed
+to the CPU 150, which can detect where the commanding
+hand is within the visual field of view of the camera sensors,
+that are located around the display screen in order to assess
+which area of the screen the hand is parallel to at any given
+point.
+
+[0182] Most ideally, multiple camera sensors are pro-
+vided, operating simultaneously to allow for the optical
+triangulation-based range measurement of a hand, which
+enables the distance of the hand from the display screen to
+be determined and facilitates the determination of the 3D
+shape of the gesture, or gestures performed by the hand as
+well as the hand’s motion. Ideally, the multiple cameras have
+a wide field of vision, so that exact positioning of a user’s
+hands is unnecessary.
+
+[0183] The computer vision sensor unit 110 may be
+supplemented with infrared sensors, for the purposes of
+calculating depth and distance.
+
+[0184] This computer vision sensor unit 110 feeds infor-
+mation back to the device’s central processing unit (CPU)
+150 (or a separate computer system for the display screen
+itself (this is not shown)) based on the user’s touch-free
+interaction with the display screen 100, in order to extract,
+analyse and understand the user’s touchless commands and
+respond in real time to them.
+
+[0185] Based on where the hands are located in relation to
+the screen, and the specifics of the hand gesture made, (such
+as its shape, speed and trajectory), the CPU can calculate
+which part of the screen the user’s gesture correlates with,
+in order to determine and facilitate the user’s desired selec-
+tion.
+
+[0186] ‘To enable this, the gesture made must be matched
+with a pre-set gesture (stored in a database on the device’s
+memory) that is capable of modifying the specific wash
+option displayed on the area of the screen which the user’s
+gesture is identified as being directed at.
+
+[0187] Some wash modifications can be triggered by ges-
+tures that do not need to be made in any specific location in
+relation to where information is displayed on the screen. An
+example may be the dynamic gesture of undulating fingers
+in order to select a spray of water from the atomising
+nozzles, which may be interpreted as selecting that option
+regardless of where, above the hand cavity, that gesture is
+performed. However, other modifications to the hand wash
+may require that a non-touch gesture is performed in a
+specific location in relation to where controllable informa-
+tion is presented on the display screen. Alternatively, a
+modification request may require the trajectory of the hand
+to be moving towards a specific location in 3D space in
+relation to where controllable information is displayed on
+the screen. For instance, gesturing the hands in the general
+direction of a water temperature or water pressure icon on
+the display screen, may be required to initiate an increase or
+decrease in water temperature or pressure.
+

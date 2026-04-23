@@ -1,0 +1,147 @@
+US 2024/0026663 Al
+
+effective manner, and gives a psychological reward for
+correct hand washing. Similarly, the display screen 100
+images may transform as the user rubs soap off their hands
+according to the user’s hand movements.
+
+[0240] The primary aim of the handwashing system is to
+encourage the users to perform suflicient and appropriate
+hand washing in accordance with the CDC’s recommended
+handwashing guidelines and to do so in a resource-efficient
+manner. The purpose is not to try to enforce compliance by
+surveillance monitoring tactics that could result in punitive
+measures taken against those who do not comply with a
+specific protocol, but rather to create a new device and
+system that functions in a way that automatically ensures a
+user’s adherence to the correct CDC recommended
+sequence, using plain soap and water.
+
+[0241] Of note, many current automatic hand washers that
+seek to enforce better hand washing have an in-built system
+for monitoring a user’s compliance with the device. My
+innovation is not attempting to enforce hand washing by
+control management, but is designed to facilitate the
+improvement of hand washing by engaging the user, pro-
+viding them with the psychological reward of directly con-
+trolling and effectively altering the nature of the content that
+appears on the screen in real-time, during the washing
+process itself, thus giving the hand washing experience a
+dopamine inducing gaming-like effect. A novel strand of this
+control is the ability of the user to modify, in a touch-free
+manner, their selected wash during the wash process.
+[0242] By being able to perform gesture control within the
+cavity, the user does not have to move their hands from
+where gesture control is performed in order to continue their
+hand wash procedure from within the cavity. If the modifi-
+cation is done mid-wash then gesture control outside the
+cavity could pose the problem of dripping wet hands, with
+contaminated water and soap potentially falling onto sur-
+rounding surfaces (including the floor) thus spreading
+germs.
+
+[0243] The content displayed on the display screen is
+ideally customised both for the particular wash process
+selected by the user, and the detected characteristics of the
+user. For example, the directions and information provided
+to a user with muddy hands can be different to that provided
+for a user with relatively clean hands.
+
+[0244] The content to be displayed on the display screen
+(and indeed types of wash process that are available), can be
+updated via the wireless communication module 160.
+[0245] Rather than providing a display screen directly
+attached to the handwashing device 101, a separate display
+screen could be provided, allowing the display screen to be
+placed at a different height, and to electrically isolate it from
+the washing and drying machinery of the handwashing
+device.
+
+[0246] Processes
+
+[0247] As described herein, aspects of the handwashing
+device 101 may be controlled by interactive instructions
+given by the user, some aspects though may be controlled
+principally by the use of proximity sensors in the cavity 900.
+[0248] When the sensor 510 first detects the presence of a
+hand in the hand washing device then, unless an alternative
+option such as drying has been selected via the display
+screen 100, the hand washing process will begin. The control
+unit 600, after a pre-set/determined delay which enables the
+user to position their hands properly within the device, will
+activate the solenoid valve 245 to allow water, pressurised
+
+Jan, 25, 2024
+
+with the aid of a pump 250, to flow through the water outlets
+310—this water may be atomised via an atomising nozzle
+315.
+
+[0249] The control unit 600, also activates the solenoid
+valve 225 to allow liquid soap, pressurised with the aid of a
+pump 230, to flow through the soap flow splitter 285 and
+soap outlets 320. This is done simultaneously with the water
+dispensation, or slightly before or after.
+
+[0250] The hand rubbing stage then begins; a countdown
+and visual instructions of correct hand rubbing technique
+may appear on the display screen 100.
+
+[0251] The user has the option of either rubbing their
+hands together within the machine 900 or outside of it. If the
+user rubs their hands together outside of the machine, at this
+point during the hand washing procedure, a computer vision
+sensor unit 110 detecting this hand rubbing motion can
+trigger an interactive visual (that reacts to the user’s hand
+motions) to appear on the display screen 100, thus rewarding
+the user psychologically for taking sufficient time to rub
+their hands.
+
+[0252] The display screen 100 may also show instructions
+of the hand washing method, including a way that enables
+the user to override the standard time sequence afforded to
+hand rubbing and allow the rinsing stage to be brought
+forward.
+
+[0253] This ability to override the countdown will be set
+by the control unit 600 to only be allowed to occur after a
+set period of time, and will be established by placing the
+hands in their original starting position within the housing
+unit 900 and keeping them relatively still (i.e. not actively
+tubbing them). This relative stillness will be detected by a
+sensor 500 which will relay this to the control unit 600, and
+set the rinsing stage in motion.
+
+[0254] Alternatively, the user can continue rubbing their
+hands together within the device 900 until the countdown
+ends, when they will be instructed via the display screen 100
+to return their hands to the original starting position. If the
+user needs more rubbing time, they can keep rubbing their
+hands together within the device. There will be an upper
+time limit after which, no matter the positioning or motion
+of the hands, providing they are still within the unit, the
+water rinsing stage will begin regardless.
+
+[0255] Shortly before the rinsing stage does commence, a
+visual (and possibly audible) alert on the display screen 100
+will notify the user that the rinse stage is about to begin.
+[0256] The control unit 600 will trigger the moving units
+300 to move downwards away from their resting place in the
+direction of the fingertips via the motorised pulley/trolley
+system 330 and associated motor 290. At the same time, with
+the aid of a water pump 250 and a solenoid valve 245, the
+control unit 600 will initiate the release of pressurised water
+through the water outlets 310 on the moving units 300.
+Sensors 500, meanwhile, will encourage the water to target
+the hands to ensure their full coverage whilst limiting water
+wastage.
+
+[0257] When the water passes the fingertips, the moving
+units 300 once again move up the hands, to the ‘level’ 550
+at which the washing process started, still releasing water. At
+any point during the rinsing stage the hands can be rubbed
+together within the device, if desired, to improve the soap
+removal. The process is continued with the final rinse being
+completed when the water spray passes the ends of the
+fingers and the water spray stops.
+

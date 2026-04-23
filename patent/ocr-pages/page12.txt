@@ -1,0 +1,110 @@
+561 Yes
+
+      
+
+Patent Application Publication Jan. 25,2024 Sheet 11 of 14 US 2024/0026663 Al
+562
+
+Hands continue to be rubbed
+
+Rinse stage is delayed for a set
+duration or until hands cease
+to be rubbed
+
+ 
+
+ 
+
+ 
+
+ 
+
+No
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Brief delay to allow the user to position their hands
+
+ 
+
+ 
+
+563 and an alert given that rinse will begin
+Moving unit starts moving down
+564
+
+again as rinse stage begins
+
+ 
+
+ 
+
+Atomised water spray released onto hands (starting at the same
+565——|__ position that it initialy released water from) - the hands can remain
+still or be rubbed together within the cavity to aid removal of soap
+
+ 
+
+ 
+
+Trajectory of water sprays on moving units pass the
+fingertips and sensors detect this and alerts the CPU
+
+'
+
+Moving units continue to release water as they travel up again to where
+they started releasing water. This cycle of water released from the moving
+567——| __units as they travel up and down may be repeated for a number of
+cycles - the speed of moving units and/or pressure of water
+
+may vary as it does this
+
+©
+
+568+ An alert notifies the user that the rinse cycle has ended
+
+'
+
+After the wash has ended, and following a brief delay, if a sensor detects
+569~—_ that hands are positioned near the entrance of the cavity where the air
+outlets of the dryer are located, the hand dryer starts
+
+566——
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Hand dryer continues functioning until a sensor detects the hands are
+removed from the entrance or until a predetermined time has elapsed
+
+Fig. 11
+
+570——
+
+ 
+
+ 
+
+ 
+

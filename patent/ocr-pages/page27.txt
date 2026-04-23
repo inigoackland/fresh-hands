@@ -1,0 +1,154 @@
+US 2024/0026663 Al
+
+[0207] A quick wash which is aimed for situations
+where a standard wash is not appropriate (for example,
+a small amount of fruit juice on the hands), or where the
+user simply wants a quick freshen up rather than a full
+wash. It can also be selected when a user is in a hurry
+and would not wash their hands at all if doing so
+entailed a longer process.
+
+[0208] A rinse only option, which would prove benefi-
+cial for some people who have bad eczema and wash
+their hands with emollients instead of soap—people
+with this problem sometimes carry their own solution
+around. They can rub their own moisturiser onto their
+hands and then opt for a rinse only mode. Unlike
+conventional taps, which also facilitate this ability, this
+water rinse will, by virtue of the device’s design, cover
+the whole of the hands.
+
+[0209] As previously discussed, the application of the
+water, and the liquid soap, can be customised both by user
+input, and by sensed data such as the location of the user’s
+hand within the cavity. The handwashing device 101 system
+ideally uses sensors to automatically modify the volume and
+targeted location of the cleansing fluid and water that it
+releases depending on the position and size of the users’
+hands. The water spray can be atomised. These factors will
+significantly reduce the amount of water needed to wash
+hands, especially when compared with the amount of water
+that is unnecessarily wasted when standard taps are used.
+The quick wash option, used to freshen up hands, (for
+example, getting rid of a little sticky fruit juice), has an even
+greater impact on water conservation. This mitigates avoid-
+ance of washing due to the process being unnecessarily
+time-consuming. With water being released from atomising
+nozzles onto both sides of the hands simultaneously it can
+also be more resource eflicient than the equivalent action
+achievable by a running faucet.
+
+[0210] In addition to selecting various modes of wash at
+the start of the washing process, there may also be an option
+to activate extra soap, extra rinse or a longer hand rubbing
+time during the hand washing process.
+
+[0211] This device addresses a limitation with pre-existing
+systems in that current automatic hand washing devices only
+allow a very limited choice, if any, over the washing process.
+Conversely, this device enables a wide range of choices
+based on the user’s actual needs.
+
+[0212] Multiple User
+
+[0213] There may also be an option of an extended touch-
+free hand washing device designed to accommodate mul-
+tiple users at the same time, when an elongated, multi-user
+handwashing device is provided.
+
+[0214] Referring to FIG. 14, the extended washing device
+has a similar shape and design to the single cavity device but
+its horizontal width from left to right will be notably longer,
+and its appearance is akin to an elongated trough. Users will
+have even greater freedom of hand movement. Although
+there is a long line of nozzles that actively target-spray fluid
+onto the hands, only those nozzles that have the hands in
+their target range will be activated to dispense the soap and
+water. Accordingly, the user can activate release of fluid
+from anywhere along the horizontal width of the device,
+which can customise the wash according to the user’s
+individual hand locations.
+
+[0215] This is in contrast with conventional multi user
+washing stations, where multiple faucets share an elongated
+sink and both the location the user stands in and where they
+
+12
+
+Jan, 25, 2024
+
+place their hands are largely dictated by the positioning of
+the faucets. An additional advantage of the invention dis-
+closed in this specification is that the elongated device can
+accommodate a larger number of people washing their hands
+simultaneously than would be possible in a extended sink (of
+equal horizontal length) with multiple faucets.
+
+[0216] This is not only space-saving, but it also reduces
+the number of control boards and other fittings such as
+pumps, water pipes, air pipes and filters that are needed.
+Additionally, it optimises the number of users that can wash
+their hands at the same time, rather than the conventional
+logic of one user per basin, meaning reduced time spent
+waiting to wash the hands. This can be with or without a
+display screen, although the inclusion of a touch-free screen
+is optimal for encouraging greater engagement in the hand
+washing process and allowing more personalised user con-
+trol.
+
+[0217] As well as the type or sequence of wash, the
+handwashing device could provide a means for the user to
+input or alter preferred water, soap and drying temperatures
+and pressures.
+
+[0218] The handwashing device 101 may also allow the
+user to alter the washing process as the washing process is
+underway; this is more efficient both for the user’s time and
+the handwashing resource usage than having a user simply
+restarting or repeating the washing process. This alteration
+during the handwashing process may be accomplished by
+the user employing some of the previous listed input types,
+such as voice control, or by using hand gestures within the
+cavity.
+
+[0219] Gesture Control Specifics
+
+[0220] Referring to FIG. 13, when non-touch gesture
+control is enabled 580, the CPU 150 determines 581 the
+hand shape, size, motion, and trajectory from the data input
+from the computer vision sensor unit 110.
+
+[0221] When there is a sufficiently close match between a
+detected 582 non-touch hand gesture and a pre-set digital
+model stored by the CPU, the hand gesture and its location
+in 3D space are marked digitally.
+
+[0222] The CPU correlates the visual detected (i.e. the
+hand gestures made and their location in 3D space) with the
+location of information displayed on the screen at the time
+when the hand gesture is made.
+
+[0223] If the detected gesture sufficiently matches a ges-
+ture stored in the device’s database that can modify a
+specific hand wash option that the user’s hand is identified
+583, 585 as gesturing in relation to, then the selection and/or
+alteration of wash sequence that can be triggered by that
+gesture is activated 584.
+
+[0224] The computer vision sensor unit 110 continues to
+monitor 586 the characteristics of the user’s hands, to detect
+further gestures which may indicate a modification of the
+user instructions, essentially repeating the previous steps.
+When the user has conveyed their instructions to the hand-
+washing device 101, their hands are inserted into the cavity
+900 for the washing and drying steps to be performed.
+Alternatively, if the gesture control is performed within the
+cavity the hand washing may be modified even more seam-
+lessly without the user needing to insert their hands into the
+cavity again to continue the washing process.
+
+[0225] The gesture control recognition could be trained
+using the procedure proposed in ‘Human hand gesture
+recognition using a convolution neural network’ by H. Lin,
+M. Hsu and W. Chen, 2014 IEEE International Conference
+

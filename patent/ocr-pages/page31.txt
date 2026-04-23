@@ -1,0 +1,146 @@
+US 2024/0026663 Al
+
+matically stop the motorised fan 710 if it is active, for energy
+saving reasons. Alternatively, if the additional air purifying
+feature has been active for a predetermined period of time,
+it can be programmed to automatically turn off. Similar to
+other information relating to the hand washing device, any
+information regarding this additional air-purifying function-
+ality, such as when its filter should be replaced (and its
+frequency of use), can be relayed wirelessly back to the
+owner or maintainer of the device. They can also remotely
+control the purifying feature according to when they want it
+to be active, and this may be determined by them on the
+basis of the information they remotely receive from it. Data
+from the air quality sensor 130 can be transmitted by the
+wireless communication module 160 for analysis.
+
+[0279] By having the option of combining an air purifier
+within the hand washing device (separate to the air filter
+used for the hand-dryer) it has the added benefit of being
+more space efficient than if these features were in separate
+devices.
+
+[0280] It will be appreciated that the provision of a sepa-
+rate air purifier is optional. The need for this will vary on
+factors such as the size of the room and its general air
+quality, as well as whether there are other air purifiers in the
+vicinity, for instance, if a number of these hand-washing
+devices were in a single room.
+
+[0281] Having this additional air purifying functionality
+means that the air filter for the hand dryer should last longer.
+In order to address the risks associated with air filters not
+being replaced when they should be, which would result in
+dirty air being used to dry the hands, and spread out across
+the room, smart feedback from the device can give advance
+notification of when a replacement is due, enabling a
+replacement filter to be automatically ordered and delivered
+in due time. It also mitigates the risk of unhygienic aerosol
+particles, that are present in plumes created when a toilet is
+flushed in a washroom, from landing on surfaces that are
+touched by the user, or even landing directly on the user’s
+hands after they have just washed them.
+
+[0282] Furthermore, the ability to remotely relay informa-
+tion to and from the device’s control unit 600 and CPU 150,
+enables the non-hand drying air purifier to be turned on or
+off remotely, (such as in circumstances when its use is not
+necessary), in order to reduce energy consumption and
+conserve filter life.
+
+[0283] The optional air purifying filter is separate to the
+hand drying filter. This means that if someone forgets to
+replace the filter for the hand dryer, given that the air in the
+room should be cleaner, the user has less of a chance of
+drying their hands with contaminated air.
+
+[0284] The additional air purifier, incorporated to improve
+the air quality in the device’s location, can be programmed
+to switch on and off automatically when the air contamina-
+tion level is detected to be at certain levels of quality. An air
+quality detector would be required to determine the air
+pollution levels, whether integrated into the device or situ-
+ated elsewhere in the room. Many bathrooms have poor air
+quality, and would benefit from having an additional air
+purifier for the room within a hand-washing device.
+[0285] Dehumidifier
+
+[0286] The device may additionally incorporate within the
+housing a dehumidifying section as opposed to an air
+purifying section, or this dehumidifying functionality may
+be incorporated with the air purifier as a combined air
+purifier and dehumidifier.
+
+Jan, 25, 2024
+
+[0287] Such a dehumidifier is particularly useful in a damp
+room, and like the air purifier solves the issue of needing
+multiple devices whilst maximising spatial efliciency. Its
+dehumidifying effect, like the air purifying effect, can be
+programmed to turn on or off according to user traffic.
+[0288] The air purifier and/or dehumidifier are features
+that can be incorporated in embodiments of the hand wash-
+ing device, providing a novel method of optimising condi-
+tions ina restroom or similar setting via an all-in-one device,
+thereby saving space, and cutting down on electrical and
+water drainage points. It also means that these varied ele-
+ments can simply be controlled in a programme that works
+in tandem with when others are near to or using the device
+or when there is heavy use of the room. This is particularly
+pertinent to diminish any impact possibly caused by the
+noise emanating from motorised fans. Since the additional
+features are contained within a single unit this makes it very
+simple to orchestrate and harmonise their respective func-
+tioning and can have the effect of improving the environ-
+ment of the room, and thus facilitating an inviting hand-
+washing experience.
+[0289] Washrooms, in particular, are often damp environ-
+ments where moisture in the air can facilitate the growth of
+pathogenic spores and bacteria. Since my hand washing
+device is already connected to a drainage outlet it means that
+the addition of a dehumidifier would render it naturally
+suited to disposing of the moisture it removes from the air.
+[0290] Ideally the dehumidifying section would be situ-
+ated behind the back wall of the inner cavity, and above the
+drainage outlet, so that it can naturally self-drain without any
+complex mechanical requirements to achieve this effect.
+[0291] It will be realised that the CPU 150, associated
+arithmetic and logic unit, and memory, and the control unit
+600, could be integrated, or different control means could be
+distributed through the device in various ways as is well
+known in the art.
+[0292] The system is smart in operation, with its sensor
+capacity capable of determining the real time location of
+hands in 3D space. This context awareness operates in
+conjunction with the cavity’s integrated smart water and
+soap targeted release mechanisms, to optimise resource
+efficiency and handwashing efficacy.
+[0293] The system has fully autonomous operational
+capacity—it performs tasks autonomously without the need
+for the direct command of a user, in contrast with basic
+handwashing appliances that need individual user activation
+to trigger the release of a specific fluid: e.g. placing a hand
+beneath, or in front of, a specific IR proximity sensor, in
+order to dispense water, or soap.
+[0294] The system has a computer processor and sensors
+that enable AI functionality
+[0295] The system has connectivity between sensors and
+the CPU, and an ability to connect wirelessly to other
+devices in order to facilitate its process of autonomous
+intelligent decision making.
+[0296] The system has context awareness, whereby it can
+perceive a wide range of information from its surrounding
+environment through sensors, which can then be utilised to
+make autonomous decisions and to provide direct assistance
+to the user.
+[0297] The following combinations of elements and fea-
+tures are of particular interest:
+[0298] A001.
+[0299] A smart handwashing device comprising:
+
+[0300] a handwashing cavity large enough to allow
+
+freedom of hand movement and the rubbing of both
+hands together within it;
+

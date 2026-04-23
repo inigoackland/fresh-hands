@@ -1,0 +1,150 @@
+US 2024/0026663 Al
+
+rubbing of hands can be efficiently performed from within
+the cavity as a user’s hands are extended down within the
+cavity.
+
+[0077] Nozzles on opposing walls (front and back) simul-
+taneously target the hands that move within the cavity space,
+obviating the need for a faucet or any liquid dispensed
+external to the cavity.
+
+[0078] Sensors from within the cavity determine the loca-
+tion, orientation and movements of the hands in order to
+deliver targeted spray.
+
+[0079] The cavity facilitates a fully automated hand wash,
+in accordance with the CDC’s recommended sequence using
+only plain soap and water (not requiring the use of antimi-
+crobials) to ensure the wash’s efficacy.
+
+[0080] The cavity enables the uninterrupted transition
+between the various different stages of the hand wash for a
+more seamless handwashing experience, by targeting the
+respective fluids dispensed (i.e. soap and water) onto the
+hands. This means that the hands’ movement does not need
+to be restricted, nor do they need to be placed beneath a
+specific sensor or outlet, or be consciously manoeuvred
+beneath a water or soap flow to achieve full hand coverage.
+[0081] By dispensing its soap and its water onto wherever
+the hands are located and avoiding the areas where they are
+not located, with every wash it automatically customises the
+amount of fluid dispensed according to the specific user’s
+hand characteristics, thereby optimising resources used.
+[0082] Typically, the height of the insides of the open
+cavity will be greater than 30 cms to allow for all hand sizes
+(from the creases of the wrists to the fingertips) to be
+accommodated when extended down within the cavity as
+well as allowing sufficient additional space to keep the tips
+of the fingers sufficiently clear from the base of the cavity,
+although in general it will be much longer than this to allow
+for the additional accommodation of extended forearms.
+[0083] The width will vary according to the number of
+users intended for the cavity, but for a single user it will
+typically be approximately 44 cm.
+
+[0084] The walls of the sides (connecting the front and
+rear of the cavity) may be less high than the walls of the front
+and rear walls, and in some instances may be only a small
+fraction of their height. In addition, these side walls may be
+of a transparent material.
+
+[0085] The bottom of the cavity (base) will have a concave
+surface so that any waste fluids collecting at the sides drain
+freely to a waste outlet.
+
+[0086] The depth of the device’s cavity (the distance
+between its front and back wall) will typically be about 26
+cm.
+
+[0087] The cavity dimensions are suflicient to allow free-
+dom of hand movement and the rubbing of both hands
+together to occur within the cavity whilst making it easy for
+hands to avoid touching the sides of the cavity and mitigat-
+ing risks of hands being contaminated by splashback when
+receiving water and soap from angled atomising nozzles.
+[0088] The front and rear walls may have slight concavity
+in order to enable more efficient spraying and less chances
+of water splashing occurring.
+
+[0089] Antimicrobials are not required because the offi-
+cially recommended guidelines can be followed efficiently
+including effective rubbing, and there is less likelihood of
+cross-contamination during the washing process. This
+reduced risk is helped by the large, relatively open cavity
+which can accommodate both hands for effective rubbing
+
+Jan, 25, 2024
+
+within the cavity, as opposed to the narrow single-hand
+cavities that typify known automatic hand sanitisers where
+the antimicrobial solution released has repetitive contact
+between the hands and the container walls.
+
+[0090] Referring also to FIG. 2, the front wall 920 and rear
+wall 930 of the cavity 900 are oriented parallel to each other
+and spaced sufficiently to allow the user to insert their hands
+between them with room for moving the hands. A bottom
+wall 950 extends between the front wall 920 and rear wall
+930. The bottom wall 950 has a sloping concave surface that
+catches and directs used water and soap to a waste outlet 960
+to be directed into the waste system via the waste outlet pipe
+965. Side walls 940 may extend perpendicularly between the
+front wall 920 and rear wall 930, and upwards from the
+bottom wall 950, but need not extend the full height of the
+front wall 920; the side walls 940 prevent water from the
+washing process from escaping the handwashing device
+101, but are chosen to be low enough to allow convenient
+hand movement and access to the cavity.
+
+[0091] The open sides allow greater user visibility of the
+hands (given the extended depths of the cavity) and greater
+freedom of hand movement, with less risk of contamination
+from inadvertent touching of the side walls.
+
+[0092] The open sides allow increased air circulation
+within the cavity thus maintaining a fresher, and less humid
+environment, which will be less likely to harbour the growth
+of moulds and pathogens. It is important that the hand
+washing area, including the cavity’s surfaces, is kept as
+clean as possible, especially since antimicrobials are not
+being used.
+
+[0093] A further benefit of having open sides is that it
+allows multiple single handwashing devices to be placed
+side by side thus creating an elongated handwashing device,
+without large modifications being required.
+
+[0094] Referring also to FIG. 8, water 310 and soap outlets
+320 are provided on two parallel moving units 300, one of
+which is situated on the rear wall 930 of the inner housing,
+and the other on the front wall 920 of the inner housing. The
+water 310 and soap outlets 320 each respectively comprise
+an array of water atomising nozzles 315 and soap spraying
+nozzles 325 to direct a spray of water and soap into the
+cavity 900. A water pipe 240 and soap pipe 220 supply the
+moving unit 300 with water and soap.
+
+[0095] Each separate moving unit consists of a single
+rectangular bar, through which runs a water pipe that leads
+to atomising nozzles for dispersion of the water, and a soap
+pipe that leads to atomising nozzles for dispersion of the
+soap. The moving units move up and down within the cavity
+along a vertical axis, much like parallel elevators moving in
+unison (in contrast to horizontal movement that would be
+akin to a conveyor belt; if the moving unit was horizontally
+inclined and sprayed the hands the fluid would fall back onto
+the lower moving unit, pose a contamination risk and risk
+clogging the moving units fluid outlets with the dirty water
+and soap that falls off the hand). The nozzles on each moving
+unit will move up and down (in a vertical direction) with the
+moving unit, in syne with the corresponding nozzles on the
+moving unit directly opposite, in order to be optimally
+placed to target the water or soap onto specific parts of a
+hand that is downwardly disposed into the cavity.
+
+[0096] References made to ‘soap spraying nozzles’ refer to
+soap atomising nozzles. Having nozzles strategically placed
+on opposing sides of the cavity enables the targeted spray to
+cover both sides of the hands simultaneously. This results in
+

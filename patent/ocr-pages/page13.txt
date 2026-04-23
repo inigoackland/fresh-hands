@@ -1,0 +1,79 @@
+Patent Application Publication
+
+ 
+
+588) Dormant State
+
+ 
+
+ 
+
+ 
+
+  
+    
+
+ 
+
+Is person
+ufficiently centre framé
+of sensor unit's field
+
+of view?
+592
+
+  
+   
+   
+        
+
+hand
+detected sufficient!
+large and/or resolution
+of hand visual
+sufficiently
+high?
+
+ 
+
+593
+
+Yes
+
+Jan. 25, 2024 Sheet 12 of 14
+
+ 
+  
+      
+  
+  
+
+US 2024/0026663 Al
+
+ 
+
+ 
+
+ 
+
+Delay }
+
+590
+
+ 
+
+ 
+
+Non-touch gesture control
+is enabled
+
+ 
+
+r—— 580
+
+ 
+
+ 
+
+Fig. 12
+

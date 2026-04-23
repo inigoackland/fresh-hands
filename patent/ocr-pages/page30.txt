@@ -1,0 +1,153 @@
+US 2024/0026663 Al
+15
+
+[0258] Further rinses, with the moving units 300 travelling
+up and down the hand, may be enabled by either selecting
+this option via the display screen 100 at the start when the
+mode of wash is selected, (e.g. with an extra rinse mode), or
+by activating a longer rinse on the display screen 100 during
+the rinse itself. There can also be an option for increasing the
+water pressure to aid more thorough rinsing.
+
+[0259] The moving units 300 and/or the water blades
+could be utilised to sterilise the cavity when not in use.
+[0260] Rapid Rinse Selection
+
+[0261] When a long wash time is given as a default, this
+may result in people simply avoiding washing when there is
+only a requirement for a rapid rinse, and likewise, ifa person
+is in a hurry, hand washing may be avoided if the process is
+too time consuming. The described system therefore allows
+people to select a light and rapid rinse when appropriate, for
+example if fruit juice has made the hand sticky, such that a
+very limited and pre-automated option would otherwise
+mean that they must go through an unnecessarily long, and
+also wasteful, washing process.
+
+[0262] It also encourages people to wash their hands who
+would otherwise be disinclined to wash their hands if doing
+so meant they have to touch a surface (such as a faucet) or
+control mechanism which others may have touched with
+dirty hands.
+
+[0263] There is a need to motivate more frequent and more
+efficient hand washing practices. This device meets the need
+to inspire greater adoption of hand washing by developing
+user confidence in the effectiveness of the hand washing
+method and by avoiding time wasted.
+
+[0264] The rapid initial water, followed by soap applica-
+tion, the seamless and automated nature of the wash, and the
+fact that there is full hand coverage on both sides of the
+hands simultaneously during the soap and water application
+stages (with these applications being visibly clear to the user
+given the sizable open nature of the cavity) means that it is
+quicker to perform the recommended CDC hand wash in an
+effective manner than is possible with a sink and faucet. It
+also provides the user with greater confidence of an effective
+hand wash having been achieved, particularly in light of the
+wide capacity for errors and human variation that occurs
+during the handwashing process using a sink and faucet. The
+soap-glove effect ensures that there is no user doubt as to
+whether sufficient soap has been used during the handwash-
+ing process.
+
+[0265] User engagement is further enhanced by virtue of
+the instructive, informative, educational and advertising
+material displayed on the screen that the user can interact
+with in a touch-free manner, and by creating different modes
+of wash that the user can easily choose between in a
+touch-free manner.
+
+[0266] Soap Levels; Filters
+
+[0267] Hand washing locations need soap replacement,
+and those with hand dryers need filter replacements. Wher-
+ever the hand washing location involves a device integrating
+electronics, servicing and maintenance are also important
+considerations. The ability to effectively wash hands is
+prevented when such devices are not adequately maintained,
+and most commonly when they run out of soap. Without
+advanced notice that resources are nearly depleted being
+provided to those maintaining the device, and without
+remaining levels of, for instance, cleansing liquid being
+clearly relayed to the user, the problems relating to this are
+exacerbated. The CPU 150 monitors the soap level sensor
+
+Jan, 25, 2024
+
+140 and transmits an alert to a building maintenance system
+when the soap level reaches a set low level. Similarly, the
+length of time that the filter 410 has been used can be
+monitored, and an alert transmitted when a set duration has
+been exceeded. These alerts may conveniently be transmit-
+ted using the wireless communication module 160.
+
+[0268] As well as helping prevent the handwashing device
+101 running out of soap, in the event that the soap has been
+exhausted, the handwashing device 101 can indicate this to
+the user via the display screen 100.
+
+[0269] Customisation
+
+[0270] The availability of interaction with the display
+screen 100 can be used to control the type of hand wash
+desired by the user, according to their specific touch-free
+selection. It can also further enhance the hand washing
+experience by providing the user with an immersive inter-
+active control over what is displayed on the screen 100,
+providing the hand washing process with a gaming like
+reward. This encourages the user to engage with the hand
+washing experience and for longer.
+
+[0271] The scope of the customisability that is available
+without the user having to physically touch the device, and
+which is greatly enhanced by its interactive touch-free
+display screen, means that this device can address the user’s
+specific needs. Thus, the specifics of the wash may be
+customised according to the size of the hands and how much
+of the hand and arm need washing, as well as the mode of
+washing desired.
+
+[0272] Transparent Front
+
+[0273] Acasing design option allows the user to view their
+hands through a transparent section on the front-facing wall
+of the device. In addition to the aesthetic appeal of this, this
+option is designed to increase user confidence in the hand
+washing process, and thereby encourage them to use the
+device. Further, a design may be included on the rear wall
+930, for example a pair of hands, to indicate to a user where
+their hands are to be placed, and the transparent front allows
+such a design to be easily seen.
+
+[0274] Illumination may also be provided for the cavity,
+preferably integrated with the transparent front. The illumi-
+nation can serve to direct a user to the handwashing device
+in dimly lit environments, and can also be co-ordinated with
+the washing process and display screen (for example, the
+illumination could change colour or pulse) to indicate points
+in the washing cycle or for display.
+
+[0275] The side walls 940 may also be transparent.
+[0276] Environmental Purifier
+
+[0277] Referring to FIG. 8, there is also an option to
+include an additional air purifying feature 700 within the
+washing device, for improving the air quality of the location
+of the device in a strategic manner.
+
+[0278] This air purifying functionality may be connected
+to an air quality sensor 130, either on the device itself, or
+elsewhere in the room where it is located, which can send a
+wireless signal to the control unit 600 (and/or CPU 150) of
+the washing device when it detects that a certain level of air
+contaminants are present. The device’s control unit 600 can
+then automatically activate a motorised fan 710 for this air
+purifying feature, so that air from the room is drawn into this
+additional air purifying section, and through its filter 720,
+before purified air is then circulated back into the room.
+When the air quality sensor determines that the location’s air
+pollution is below a certain level it can send a signal to the
+control unit 600 of the washing device, which will auto-
+

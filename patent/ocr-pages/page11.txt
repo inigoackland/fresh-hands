@@ -1,0 +1,77 @@
+Patent Application Publication Jan. 25,2024 Sheet 10 of 14 US 2024/0026663 Al
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+ 
+
+  
+
+550 Sensor detects hands within cavity
+551— Brief delay to allow the user to position their hands
+552 Moving units travel downwards
+553 Atomised water released onto hands
+554 Atomised soap released onto hands
+
+Sensor detects water trajectory has passed the fingertips and
+555 water spray stops whilst the moving units continue downwards
+556——~ Sensor detects soap trajectory has passed
+
+the fingertips and soap spray stops
+Moving units return to their resting location behind the housing lip and
+587 an alert (or countdown) signals the start of soap rubbing stage
+Alert warns soap rubbing stage is nearing its end and
+558 that hands should return to their initial starting
+position within hand cavity ready for rinse stage
+Hands detected in cavity
+Programme paused until hand Yes
+detected in cavity 560
+
+ 
+
+lor stopped if person is no longer
+detected in front of the device I 559
+
+ 
+
+ 
+

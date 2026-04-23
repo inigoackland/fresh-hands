@@ -1,0 +1,155 @@
+US 2024/0026663 Al
+
+[0048] According to the present invention, there is pro-
+vided a handwashing device according to independent claim
+1 or any of the points of interest A0001 to A0014.
+
+[0049] The present system can also overcome the inability
+of current automatic hand washing machines to strategically
+target the hands according to the user’s specific needs, and
+allow the user to control functions, such as the pressure or
+speed, and duration of water flow, in a touch-free manner.
+[0050] The phrase ‘strategically target’, in the present
+specification, refers to the ability of the device to automati-
+cally detect the location of the hands (wherever they are
+located within the cavity) and (actively) direct the spray at
+wherever the user’s hands are located within the device’s
+cavity, (whilst actively avoiding spraying those areas within
+the cavity where the user’s hands are not located). This
+targeted spraying occurs with both the water spray and the
+plain liquid soap spray, even as the hands move freely within
+the cavity.
+
+[0051] Ultimately, this ensures more effective hand wash-
+ing. It also reduces water and other resource wastage.
+[0052] The handwashing system discussed herein is
+described principally as involving the separate application of
+water, and plain liquid soap (which may of course also
+include water) on the other; however, it will be appreciated
+that a single cleaning fluid, or separate applications of
+different cleaning fluids could equally be used, and these
+could include solvent based cleaning fluids, depending on
+the application.
+
+[0053] The handwashing system discussed herein is par-
+ticularly directed to deploying soap and water as separate
+fluids. Some known systems dispense a single antimicrobial
+solution, however deploying water and soap solution sepa-
+rately is more effective, particularly for removing heavy
+debris.
+
+[0054] The provision of a relatively large, open cavity
+which can accommodate both hands allows the user to rub
+the hands together; this friction is particular effective for
+cleaning hands.
+
+[0055] The handwashing system discussed herein obviates
+the need for a faucet; the use of precision targeted nozzles
+provides many advantages, which will be discussed herein.
+[0056] It should also be noted that deploying soap and
+water only, and allowing hand rubbing, is compliant with
+current CDC guidelines on hand washing.
+
+[0057] The present system carries out cleaning steps auto-
+matically and in sequence, making the cleaning process
+convenient and eflicient, and ensures that cleaning steps are
+not missed by the user.
+
+[0058] By handwashing we are referring to any process or
+system that enables a user to carry out the correct procedure
+for effective handwashing, as recommended by the CDC,
+FDA, and
+
+[0059] WHO guidelines, which all recommend following
+the same five handwashing steps (of wetting the hands with
+water, soap application, rubbing hands together, rinsing off
+with water, drying hands), and which stress the importance
+of following the correct hand rubbing process in order to
+optimise the removal of pathogens from the entire surface of
+hands, when washing hands.
+
+[0060] According to the CDC, FDA, and WHO guide-
+lines, washing hands with plain soap and water is the best
+way to get rid of germs in most situations.
+
+[0061] The objective of the present device is to provide an
+automated means of ensuring hands are washed efficiently
+
+Jan, 25, 2024
+
+and effectively whilst adhering to the guidelines recom-
+mended by the CDC, FDA and WHO for effective hand
+washing. The present device is a fully automated, smart,
+touch-free handwashing system that uses ‘plain’ soap (i.e.
+without antimicrobial agents) and water and facilitates effec-
+tive hand rubbing (within its cavity) in accordance with
+official recommendations. Furthermore, the present device
+ensures the correct sequential order for effective hand wash-
+ing is achieved. The present device does not possess the
+limitations of requiring antimicrobials, or of requiring the
+use ofa faucet, to operate effectively. It also does not require
+the user to place their hands beneath an individual outlet for
+the dispensation of a specific fluid despite its separate
+applications of both soap and water.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+[0062] The invention will now be described, by way of
+example, with reference to the drawings, of which
+
+[0063] FIG. 1 is a perspective view of the handwashing
+device;
+[0064] FIG. 2 is a section side view of the handwashing
+device;
+
+[0065] FIG. 3 is a perspective view of a detail of the cavity
+of the handwashing device;
+
+[0066] FIG. 4 is a perspective view of a moving unit of the
+handwashing device;
+
+[0067] FIG. 5 is a section side view of the handwashing
+device showing one of the process steps;
+
+[0068] FIG. 6 is a section side view of the handwashing
+device showing another of the process steps:
+
+[0069] FIG. 7 is a sectional elevational view of the hand-
+washing device showing the moving unit on the back wall
+and the display screen;
+
+[0070] FIG. 8 is a schematic diagram of the handwashing
+device internal systems;
+
+[0071] FIG. 9 is a diagrammatic view of the control and
+logic architecture;
+
+[0072] FIGS. 10 and 11 is a flow chart showing steps of
+one hand washing process (step 560 of FIG. 10 leading to
+step 561 of FIGS. 11); and
+
+[0073] FIGS. 12 and 13 is a flow chart showing steps of an
+alternative hand washing process (the final step 580 of FIG.
+12 being the initial step 580 of FIG. 13).
+
+DETAILED DESCRIPTION
+
+[0074] Referring to FIG. 1, a handwashing device 101
+comprises a housing 200 and a hand washing portion 102.
+The hand washing portion 102 comprises a front wall 920,
+rear wall 930, bottom wall 950 and side walls 940 which
+together define a chamber or cavity 900 into which a user
+may insert their hands to be washed and cleaned. The
+housing 200 includes the control means and handwashing
+components.
+
+[0075] Cavity and Moving Unit
+
+[0076] The smart handwashing cavity is characterised by
+having a single open (and downwardly extending) cavity
+whose shape is designed to accommodate downwardly
+extending hands within the cavity and to accommodate the
+free movement of both of the hands even when rubbing
+together. The entire washing process, which includes the
+release and receipt of water, and of soap onto hands, and the
+

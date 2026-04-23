@@ -1,0 +1,152 @@
+US 2024/0026663 Al
+
+rinse stage is about to commence and after a very short
+pre-set delay the moving units begin moving down the
+cavity whilst releasing water in order to rinse the hands. The
+hands can remain still whilst this takes place or be rubbed
+together within the cavity to aid the removal of soap.
+
+[0146] This process facilitates a fully automated hand
+wash, in CDC recommended sequence, (with only plain
+soap and water being used: it does not require the use of
+antimicrobials). It is notable that there is an uninterrupted
+transition between the different stages of the hand wash, and
+that individualisation of a wash according to the individual
+user’s hand characteristics, (such as the hand size and its
+location and orientation within the cavity) is enabled.
+
+Other Embodiments
+
+[0147] In another embodiment, instead of the liquid dis-
+pensing nozzles being situated on a moving unit, these may
+be situated in a set location along the front and back walls
+of the hand cavity, with some or all of the nozzles being
+connected by pivoting couplers powered by an electric
+motor. This enables a nozzle’s angle of pivot, directed by the
+CPU, to adjust where it guides the flow of liquid as it is
+releasing the liquid, to ensure the angle and trajectory of the
+liquid spray can cover the full hand surface. This will be
+facilitated by sensors within the cavity identifying the loca-
+tion of the user’s hands within the cavity. This enables the
+hands to receive full targeted sprays, of both water and soap,
+even if the hands move about or change location within the
+cavity, without fluid being directed at places within the
+cavity where the hand is not located.
+
+[0148] The nozzles will be angled downwards in order to
+mitigate any splashback which would be more likely to
+occur if the water or soap was directed horizontally at the
+hands.
+
+[0149] In another embodiment, a plurality of nozzles that
+can release soap and water may be situated throughout the
+hand cavity, with only those that will result in sufficient
+quantity of the liquid released making contact with the hands
+being activated. As the nozzles are situated on both opposing
+(front and back) walls of the cavity, when activated they
+simultaneously achieve coverage of both the palmar and
+dorsal sides of the hands in their fluid release, as opposed to
+only one side as would be achieved by a faucet’s release).
+[0150] Blasts of water may be dispensed at different times
+from nozzles located at different heights, or they may be
+dispensed at the same time.
+
+[0151] Drying
+
+[0152] When the rinsing stage is finished the display
+screen 100 will instruct the user where to move their hands
+so that the hand dryer 400 will be activated. Referring
+particularly to FIGS. 1 and 2, in an embodiment where the
+hand dryer 400 is situated at the entrance of the inside of the
+housing of the device, the hands will be dried by moving
+them up and down past sensor 510 activated jets of air. This
+hand drying stage will not be activated until the previous
+washing, and rinsing stages have been completed.
+
+[0153] When the control unit 600 has determined that the
+hand drying stage of the wash should commence, or that a
+hand drying option has been selected by the user via the
+touch-free display screen 100, then providing the hand
+drying sensor 510 can detect the presence of a hand, it will
+activate a motor that turns a fan 420. Referring to FIG. 8, this
+draws air into the device through a filter 410 which purifies
+the incoming air, and high velocity air then passes through
+
+Jan, 25, 2024
+
+the air outlets 430 onto the hands in order to dry them. The
+drying stage will last for a predetermined period of time
+which can be reduced if the hands are removed from the
+device meaning that they will no longer be detectable by the
+sensor 510 that activates the air dryer.
+
+[0154] Once the hands are fully removed from the device,
+since the sensor 510 will no longer be able to detect them,
+the hand dryer 400 will stop, and cannot be reactivated
+unless an option requesting hand drying on the display
+screen 100 is selected and the hands are reinserted.
+
+[0155] In an embodiment where the dryer is located on the
+moving soap and water units (this is not illustrated), the
+drying process can occur with the hands in a stationary
+position, without having to move them back and forth. The
+moving units will move up and down directing jets of air at
+the hands. The dryer will stop when the hands are removed
+from the device.
+
+[0156] Internal Components: Washing/Drying Etc
+
+[0157] The housing 200 includes the internal components
+of the handwashing device 101 Referring to FIG. 8, a control
+unit 600 controls the operation of the water unit 800, soap
+unit 810, heating unit 360, hand drying unit 400 and the
+moving units 300.
+
+[0158] Water is supplied to the handwashing device 101
+via a water inlet 260, where a water pump 250, main valve
+265 and solenoid valve 245 directs the water to the water
+sheet outlets 350 and moving units 300 via a heating unit
+360, second solenoid valve 365 and water flow splitters 362.
+[0159] Liquid soap is stored in a soap container 210, with
+the liquid soap being directed to the moving unit 300
+through the soap pipe 220 directed by a soap pump 230,
+solenoid valve 225 and soap flow splitter 285. The soap
+container 210 includes a soap level sensor 140.
+
+[0160] Air is drawn from the surrounding environment
+through an air inlet 270 and filter 410 by a fan 420, and
+distributed to the hand dryer air outlets 430 via an air flow
+splitter 422. An air heating unit could be included if desired.
+[0161] The handwashing device 101 may also include an
+environmental air purifier 700, having a fan 710 which
+draws air from the environment through an air inlet 705,
+through a filter 720 and ejects the filtered air through an air
+outlet 730.
+
+[0162] A power supply 170 supplies electricity to the
+various components of the handwashing device 101.
+[0163] Control Architecture
+
+[0164] Referring to FIGS. 7 and 8, in addition to the
+control unit 600, the handwashing device 101 includes a
+CPU 150 which communicates with the control unit 600.
+The CPU 150 includes conventional processing components
+such as a logic chip and a memory. It will be appreciated that
+the processing and control means of the handwashing device
+101 could be integrated or distributed in different ways to
+achieve the same functionality.
+
+[0165] The CPU 150 is connected to the display screen
+100 and computer vision sensor unit 110. A microphone 120
+and speaker 125, and wireless communication module 160
+are also provided, connected to the CPU 150. The CPU 150
+also controls the air purifier 700.
+
+[0166] Input Means in General
+
+[0167] The processes of the handwashing device 101 may
+be controlled by several input means, ideally available and
+usable in combination to allow a user to utilise more than
+one input means, or to allow different users to utilise the
+input means necessary for their particular requirements.
+

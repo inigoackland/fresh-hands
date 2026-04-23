@@ -1,0 +1,144 @@
+US 2024/0026663 Al
+
+pathogens (as recommended by the CDC’s hand washing
+guidelines), that would then be rinsed away with water.
+Furthermore, the fluids in each narrow cavity also make
+frequent contact with both the hand and the cavity’s sides
+meaning that they rely on antimicrobial sanitisers or solu-
+tions, as these kill bacteria. Even though antimicrobial
+sanitising devices use significant resources, the logic for
+having smaller cavities is to reduce the overall amount of
+sanitising fluid required with any sequence activation.
+[0031] Current automated sanitisation systems cannot
+ensure that heavy debris will be removed from the hands.
+They are also not suitable for hand washing when the hands
+have been in contact with chemicals or have heavy debris on
+them due to the fluid in the cavity making repetitive contact
+with both the hand and the container walls, (which would
+result in chemicals or debris having prolonged hand con-
+tact). Some known automated hand hygiene stations, where
+there is heavy debris that needs removing, require the
+additional use of a faucet before undertaking the wash using
+antimicrobials.
+
+[0032] When compared with the amount of fluid released
+by standard IR proximity activated water faucets and soap
+dispensers, automated sanitisation systems that use antimi-
+crobials are very resource intensive, given that they function
+on the logic of covering everywhere with antimicrobial
+spray or solution, regardless of a user’s hand size.
+
+[0033] Whilst small and separate containers for hands
+reduces the scope of resource inefficiency and waste com-
+pared with larger hand containers, the relatively narrow
+openings of single-hand cavities pose an increased risk of
+becoming contaminated when dirty hands enter them, and of
+acting as a source of recontamination as the hands are
+withdrawn; people with visual impairments or a physical
+disability that affects motor control are at particularly high
+risk of this cross-contamination. Relying on antimicrobials
+during the washing process does not exclude the risk of
+recontamination from the cavity opening itself, but does
+reduce risks of cross-contamination from circulating or
+spraying fluids that repeatedly contact or splash both the
+hands and the cavity walls when the hands are placed within
+the narrow cavity chambers.
+
+[0034] In order to operate automatically, automated wash-
+ing systems typically have a set washing operation, which
+may not be suitable for every situation.
+
+[0035] For instance, if someone has only lightly soiled
+hands, for example if they have spilt fruit juice on them, they
+may require only a rapid rinse. However, an automatic
+system will generally execute the full program, leading to
+unnecessary washing duration or operations; as a result, the
+hand washing process is ineflicient, and people are more
+likely to avoid washing their hands. The resulting washing
+operation also unnecessarily wastes water and soap.
+[0036] There is though a need to encourage people to
+adopt sufficient hand washing.
+
+[0037] Conversely, if someone has heavily soiled hands or
+has been in contact with potentially hazardous material
+(whether chemical or potential exposure to pathogens), the
+automatic antimicrobial washing (or sanitisation) cycle may
+not be sufficient, leading to ineffective hand hygiene, or the
+necessity to repeat the process.
+
+[0038] A further problem is people who do not engage in
+proper hand washing technique, whether this be the amount
+of soap used, or the time spent washing, the rubbing of the
+hands together with the proper technique, or other factors.
+
+Jan, 25, 2024
+
+[0039] There have been a number of attempts to improve
+hand washing efficacy by monitoring of users and recording
+their behaviour (often involving individual identification
+and surveillance, to try to pressurise compliance), by
+increasing awareness of proper techniques and process
+through posters and information dissemination campaigns of
+the correct hand washing procedure and through using
+anti-microbial alternatives to soap and water.
+
+[0040] Current methods of trying to ensure efficient hand
+washing, have proved ineffective, given the relatively low
+adherence to proper hand washing techniques. According to
+a 2018 study from the U.S. Department of Agriculture,
+‘when it comes to handwashing before meals, consumers are
+failing to properly clean their hands 97 percent of the time’:
+https://www.usda.gov/media/press-release/2018/06/28/
+study-shows-most-people-are-spreading-dangerous-back-
+eria-around
+
+[0041] There is accordingly a need for a handwashing
+device that overcomes many of the limitations in the prior
+art, particularly in relation to ensuring official handwashing
+guidelines are consistently adhered to, the hand washing is
+carried out in a more time and resource efficient manner, the
+inefficiencies caused by human behavioural variability are
+minimised, and the risks of cross-contamination are reduced.
+[0042] Neither automated devices nor sinks and faucets
+have yet produced a satisfactory solution that overcomes the
+many challenges that currently exist in relation to ensuring
+effective hand washing is consistently achieved.
+
+SUMMARY
+
+[0043] A-key object of the present invention is to ensure a
+more efficient and effective automated hand washing process
+that automatically ensures the consistent fulfilment of hand
+washing in accordance with the CDC’s recommended hand
+washing guidelines, and does so without use of antimicro-
+bial spray or solution (i.e. it uses plain soap and water).
+[0044] Another object of the invention is to enable the
+CDC’s recommended hand washing guidelines to be com-
+pleted in a fully touch-free and more time-efficient manner,
+where there is minimal disruption between the steps of the
+varying stages of the handwash so as to ensure as seamless
+a flow as possible (in the sequence of separate water and
+soap applications, and hand rubbing and rinsing), as well as
+to reduce the potential for human error, confusion or uncer-
+tainty during the washing process.
+
+[0045] In light of the extreme water poverty, which affects
+a quarter of the world’s population, the universal necessity
+for frequent hand washing and the current high waste of
+resources (water and soap) during the hand wash process,
+the invention aims to consistently provide a more resource
+eflicient way of washing hands.
+
+[0046] A further objective of this invention is to reduce
+risks of cross-contamination
+
+[0047] A further object of the present invention is to
+provide a more convenient hand washing system which
+encourages users to wash their hands, and to wash them in
+an effective and proportionate manner. Another separate
+object is to allow users to customise the washing process for
+their needs, or to have this done automatically without
+disrupting the sequence of the handwash. Other separate
+advantages, which may be independently utilised, will
+become apparent from the description and drawings.
+

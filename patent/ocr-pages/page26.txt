@@ -1,0 +1,149 @@
+US 2024/0026663 Al
+
+[0188] Enabling selections and/or modifications to be
+made on the basis of the trajectory of a dynamic hand
+gesture allows the option of having customisable options
+spread out in a clear and distinctly located manner on a
+display screen, which the user can easily control even if the
+size of the display screen (or stature of the user) means that
+such customisable options are displayed in locations on the
+screen beyond the user’s natural reach.
+
+[0189] The computer vision sensor unit 110 evaluates the
+scene within their field of view in order to detect and verify
+the presence of a user and their hands. A delay period may
+be included to account for a user to position their hands. If
+a user is detected in a front on position to the device and a
+sufficiently large hand is detected by the sensor, the CPU
+may also analyse hand characteristics such as shape, size and
+the direction or speed of movement it makes.
+
+[0190] Referring to FIG. 12, the handwashing device 101
+will typically be in a dormant or quiescent state 588,
+periodically monitoring for the presence of a user 589, 590
+but not carrying out further operations or processing. When
+the presence of a user is detected, the handwashing device
+101 will then check 591 for the presence of a hand, and if
+a hand is present it will check whether the user is sufficiently
+centred in the field of view 592, and that the resolution of the
+hand and/or user is sufficient for further analysis of the hand
+and/or user to be carried out 593. If these criteria are
+fulfilled, non-touch gesture control of the handwashing
+device 101 is enabled 580. The further steps of the gesture
+control process are described below in the gesture control
+specifics section.
+
+[0191] It should be noted, however, that no gesture control
+need be required in order to automatically facilitate a full
+hand wash in accordance with the CDC’s recommended
+guidelines.
+
+[0192] The computer vision sensor unit 110 or other
+sensors could be used to determine the level of contamina-
+tion on a user’s hands automatically. For example, if a user
+has a really muddy section of their hands, as a pre-wash
+option they would probably opt for the sheet/blade of water
+which they can move the muddy area of their hands up and
+down against for however long is required to remove the
+excess mud.
+
+[0193] Gesture control in general herein refers to dynamic,
+non-touch gesture control performed in 3D space. Dynamic
+non-touch gesture control requires a free flow of hand
+motion, an absence of physical obtrusions extends the natu-
+ral area within which dynamic non-touch gesture control can
+be performed.
+
+[0194] The absence of faucet, and dispensation of water
+and soap (and possible drying) from within its cavity allow
+dynamic non-touch gesture control to be more freely per-
+formed both within and above the cavity.
+
+[0195] The absence ofa faucet also allows a single camera
+unit located above the cavity to detect a dynamic, non-touch
+gesture being performed by a user anywhere in the space
+directly above that cavity.
+
+[0196] This is particularly significant when using the
+device in conjunction with a display screen since it allows
+the trajectory of any dynamic gesture to be more easily
+determined, as there are no potential disruptions to the
+hands’ movements, or to the field of view of any optical
+sensor tracking the hands’ movements (in the area above the
+cavity itself), thus allowing the user to control any part of a
+screen, without potential disruption, even if the size of the
+
+Jan, 25, 2024
+
+display screen (or stature of the user) means that customis-
+able options are displayed in locations on the screen beyond
+the user’s natural reach.
+
+[0197] Precision-targeted spraying functionality within
+the cavity is made possible by the detection in real-time of
+hand orientation, and the shape and location of each of a
+user’s hands within the cavity. An added advantage is that
+this same process allows dynamic, non-touch gesture control
+to be performed within the cavity itself, without the need for
+additional sensors to be integrated within the cavity to
+perform this functionality.
+
+[0198] The combination of the lack of faucet, and the
+presence of sensors that determine the location, orientation
+and shape of hands within the cavity enables non-touch
+gesture control to be performed within the entire space,
+within and above the device’s cavity, in a seamless manner.
+[0199] Customisation
+
+[0200] The gesture control input means or other input
+means enables the user to have a great degree of control,
+based on their specific needs, by giving them the option to
+choose between different modes of wash, and to customise
+the various stages of the wash according to their needs. This
+device allows the user a varied selection of operations, and
+even to override or alter an initial process—for example
+more soap can be released, if desired, after the initial soap
+telease has already been activated. Any such changes can be
+done by touch-free interaction with the display screen.
+[0201] However dynamic gesture control can also be
+performed without the use of a display screen and can be
+done both from within and above the cavity in a manner that
+does not interrupt the natural flow of the wash process. For
+example, the effect of undulating fingers from deep within
+the cavity may activate additional water rinsing (without
+interrupting the flow of the wash process), or continuing to
+tub the hands together during the rubbing stage may prolong
+the actual rubbing stage by delaying the release of water
+onto where the hands are located.
+
+[0202] However, there can also be the option to control the
+device by touching the display screen—for instance, if
+maintenance personnel want to type in a passcode on the
+screen in order to unlock the machine to replace a filter or
+cleansing fluid, or for other maintenance purposes. People
+currently do not have the ability to extensively control their
+mode of hand washing and have an interactive hand washing
+experience in a touch-free manner at the same time. This
+multi-functional washing device allows the user far more
+control, and more efficient washing than current systems
+permit.
+
+[0203] Examples of washing selections which can enable
+greater control include, (but are not restricted to):
+
+[0204] A pre-wash for removing excess material from
+the hands, (for example if there is a lot of mud or sticky
+food), or for when hands have been in particularly
+offensive environments. This allows for a rapid high
+pressure wash and rinse before the standard wash, or
+another selected wash, begins.
+
+[0205] A standard wash which is the default washing
+sequence designed to follow standard recommended
+washing guidelines, unless the owner decides to modify
+this.
+
+[0206] A heavy duty wash for particularly dirty or
+contaminated hands. A higher water pressure may be
+used, and for a longer period of time.
+

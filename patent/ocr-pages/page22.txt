@@ -1,0 +1,148 @@
+US 2024/0026663 Al
+
+nozzles being used at a particular time, and to vary the
+amount of soap and water dispensed through the nozzles.
+[0117] This arrangement reduces the number of nozzles
+that the cavity 900 requires to apply soap and water to a
+user’s hands compared to an arrangement of fixed nozzles.
+The combination of the provision of a cavity which can
+accommodate both hands, and nozzles which can deploy
+water and soap in a targeted manner, mean that the system
+is highly eflicient in the use of resources, particularly with
+regards to the use of soap.
+
+[0118] Automatic Start
+
+[0119] The Automated sequential order of the hand wash
+(with no direct user determination required) is facilitated by
+virtue of the smart, large, open cavity that maps the hands’
+location within the cavity in real time, fed back to the CPU,
+and the fact that all of the applications (e.g. soap and water,
+but in some embodiments including air for hand drying)
+function within a cavity that is large enough for a user’s
+hands to comfortably extend downwards into it.
+
+[0120] Furthermore, the ability to perform gesture control
+within the cavity allows for the seamless modification of the
+wash.
+
+[0121] The device automatically starts when the hands of
+a new user are inserted into it, with a fully automated
+uninterrupted sequence initiated, involving targeting nozzles
+on parallel walls wetting the hands, then application of soap,
+followed by an alert for the user to rub their hands. The
+rinsing stage begins automatically after sufficient time has
+passed to enable a user to rub their hands together effec-
+tively.
+
+[0122] The rinsing stage will then automatically stop after
+a predetermined time, and a dryer is triggered when the user
+raises their hands towards the cavity entrance. These steps
+can all be completed without any input from the user apart
+from inserting and removing their hands from the cavity.
+[0123] The opportunity still exists for the user to modify
+the wash, if desired, by very simple actions such as, for
+example, continuing to rub their hands to extend the rinse
+stage. This results in a seamless and efficient hand wash that
+follows the CDC recommended guidelines, whilst still giv-
+ing the flexibility to modify this wash (for example if the
+hands have extra debris on them) with minimal effort and
+without creating a break in the flow of the handwash.
+[0124] Referring to FIG. 1, the housing 200 contains the
+water and soap handling means, and the control and pro-
+cessing systems, and the handwashing portion 102 is located
+on the lower part of the housing 200 accessible by the user
+from the front. On the upper front part of the housing is
+mounted a display screen 100, and a computer vision sensor
+unit 110 conveniently located above it.
+
+[0125] Referring also to FIGS. 10 and 11, the sensor 500
+detects the presence of a user’s hands within the cavity 900;
+a delay 551 may be included to allow time for the user to
+position their hands. The moving units 300 are then auto-
+matically lowered 552 to dispense water 553 onto the user’s
+hands, ideally in a directed manner as described above, and
+then dispense soap 554 onto the user’s hands. It will be
+realised that references to dispensing water and soap could
+include dispensing these in either order one after the other,
+or simultaneously.
+
+[0126] When the sensors 500 detect 555 that the moving
+units 300 have reached the fingertips of the user, the water
+atomising nozzles 315 and soap spraying nozzles 325 stop
+dispensing soap and water 555, 556. The moving units 300
+
+Jan, 25, 2024
+
+will then relocate to their starting positions and an alert may
+sound 557 to indicate to the user that the water and soap
+dispensing stage has completed, and the hand rubbing stage
+will commence. Alternatively, the moving units 300 may be
+raised and further soap and water applied (for a longer soap
+washing stage), as determined by the control system as
+described below.
+
+[0127] The automated delay between the soap application
+across the hand’s full surface whilst the hands are covered
+in soap, and the hand rinsing stage, will naturally encourage
+an efficient rubbing stage. Since the user has hands covered
+with soap (which is in a latherable state due to the prior
+application of water), and there is no faucet to tempt the user
+to prematurely rinse the soap off their hands, meaning that
+the most natural, and least effortful approach is for the user
+to rub their hands together during this delay.
+
+[0128] The temptation to rinse soap off before it has been
+properly rubbed into the hands, which is a major obstacle in
+consistently achieving effective handwashing when faucets
+are involved, is averted. The hand rubbing can occur within
+or above the hand cavity. This rubbing stage can be short-
+ened by the user’s gesture or prolonged if sensors detect that
+the user is still rubbing their hands together.
+
+[0129] When the hand rubbing stage is completed the user
+may be alerted with a sound and/or message to notify them
+to return their hands to the initial starting position 550 within
+the hand cavity ready for the rinse stage to begin 558. The
+sensors 500 check 560 whether or not the user’s hands are
+detected in the cavity 900, and if they are not detected within
+the cavity and the user is no longer detected in front of the
+device 559, the sequence stops and awaits a new user.
+[0130] If the user’s hands are detected in the cavity, the
+sensors 500 check to see if the user is still rubbing their
+hands 561. If the user is still rubbing their hands, the
+sequence may be delayed to allow the user to finish this 562,
+563.
+
+[0131] When the rinse stage begins, the moving units 300
+start moving downwards, while dispensing water 564, 565
+from the water atomising nozzles 315. As before, the water
+is directed onto the sensed region that the user’s hands
+occupy. When the sensors detect that the moving units 300
+have passed the user’s fingertips 566, direction of the
+moving units 300 are reversed and further water is applied
+to the user’s hands as the moving units 300 are raised 567.
+This sequence may be repeated, dependant on the control
+unit, as will be described below. When the rinse sequence
+has completed, the user may be alerted with a sound and/or
+message.
+
+[0132] The user may choose to finish the washing process
+at this time; the sensors 500 check to see if the user’s hands
+are still present in the cavity 900 and if they are, a drying
+sequence is initiated. For the drying sequence, filtered air is
+blown into the cavity 900 (which may be heated), in order
+to dry the user’s hands. When the sensors 500 detect that the
+user has withdrawn their hands from the cavity 900, the
+drying sequence is stopped, and the handwashing device 101
+is reset to await the next user.
+
+[0133] Referring to FIG. 3, additionally one or more water
+sheet outlets 350 may be provided to produce one or more
+water blades or sheets to dispense water to the user’s hands
+as they are inserted into the cavity 900.
+
+[0134] The addition of a water blade/sheet within the
+cavity to sheer off extra debris and/or give a more powerful
+rinse, further enhances the efficiency of the device, and can
+

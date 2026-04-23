@@ -1,0 +1,160 @@
+US 2024/0026663 Al
+
+[0301] a dispenser with nozzles, for distributing water
+and soap, are in communication with a CPU:
+
+[0302] sensors which are capable of determining the
+real time location of the hands within the cavity,
+
+[0303] wherein the CPU uses the sensed data of the
+hands’ location in real time to determine which nozzles
+should be activated to release fluid onto the hands,
+
+and/or
+
+[0304] the direction or trajectory of the nozzles’ fluid
+release,
+
+[0305] such that the trajectory of fluid released makes
+
+contact with the hands based on the location of each
+nozzle within the cavity in relation to the detected
+location of the hands within the cavity;
+
+[0306] wherein the device is further characterised by the
+CPU directing an automated sequence of targeted water
+and soap release, with the soap and water’s targeted
+application further characterised by the lack of need for
+specific hand placement/location within the cavity to
+receive any of the separately dispensed fluids, and with
+the nozzles targeted application of spray being directed
+to both sides of both hands simultaneously.
+
+[0307] A002 A smart handwashing device comprising:
+
+[0308] a handwashing cavity large enough to allow
+freedom of hand movement and the rubbing of both
+hands together within it;
+
+[0309] a dispenser with nozzles, for distributing water
+and soap, within the cavity, and are in communication
+with a gesture detection system;
+
+[0310] sensors comprising at least one camera located
+above the cavity,
+
+[0311] wherein the dispenser is capable of delivering
+more than one wash process (to both sides of the hands
+simultaneously), the particular wash process being
+determined by (the non-touch, dynamic) gestures of the
+user.
+
+[0312] the gesture detection system capable of analys-
+ing hand movements and assigning an instruction from
+the hand movements,
+
+[0313] a washing control system which accepts the
+assigned instructions from the gesture control system,
+and initiates or controls the initiation, duration and
+cessation of operation of water and/or soap dispensa-
+tion on the basis of the assigned instructions
+
+[0314] A003. A smart handwashing device comprising:
+
+[0315] a handwashing cavity large enough to allow
+freedom of hand movement and the rubbing of both
+hands together within it;
+
+[0316] a dispenser with nozzles, for distributing water
+and soap, wherein the nozzles are situated on parallel
+moving cleaning units located on opposing walls of the
+cavity which traverse the vertical height at least part of
+the cavity to release liquid soap and water onto the
+hands, with each moving unit being characterised by a
+bar whose movement is electrically powered, and
+within which soap and water pipes deliver fluid to
+dispensing nozzles on the unit;
+
+[0317] wherein the parallel cleaning moving units are in
+communication with a CPU,
+
+Jan, 25, 2024
+
+[0318] sensors, situated on at least two opposing walls
+of the cavity, which are capable of determining the real
+time location of the hands within the cavity,
+
+[0319] wherein the CPU uses the sensed data of the
+hands’ location in real time to determine which nozzles
+should be activated to release fluid onto the hands,
+and/or the direction or trajectory of the nozzles’ fluid
+release,
+
+[0320] such that the trajectory of fluid released makes
+contact with the hands based on the location of each
+nozzle within the cavity in relation to the detected
+location of the hands within the cavity;
+
+[0321] wherein the device is further characterised by the
+CPU directing an automated sequence of targeted water
+and soap release, with the soap and water’s targeted
+application further characterised by the lack of need for
+specific hand placement/location within the cavity to
+receive any of the separately dispensed fluids, and with
+the nozzles targeted application of spray being directed
+to both sides of both hands simultaneously.
+
+[0322] A004. A smart handwashing device comprising:
+
+[0323] a handwashing cavity large enough to allow
+freedom of hand movement and the rubbing of both
+hands together within it the width being elongated and
+capable of accommodating multiple users simultane-
+ously
+
+[0324] a dispenser with nozzles, for distributing water
+and soap, are in communication with a CPU;
+
+[0325] sensors which are capable of determining the
+real time location of the hands within the cavity,
+
+[0326] wherein the CPU uses the sensed data of the
+hands’ location of each user in real time to determine
+
+[0327] which nozzles should be activated to release
+fluid onto the hands of each user, and/or the direction
+or trajectory of the nozzles’ fluid release onto the hands
+of each user, such that the trajectory of fluid released
+makes contact with the hands based on the location of
+each nozzle within the cavity in relation to the detected
+location of the hands within the cavity;
+
+[0328] wherein the device is further characterised by the
+CPU directing an automated sequence of targeted water
+and soap release of each user independently, with the
+soap and water’s targeted application further charac-
+terised by the lack of need for specific hand placement/
+location within the cavity to receive any of the sepa-
+rately dispensed fluids, and with the nozzles targeted
+application of spray being directed to both sides of both
+hands simultaneously;
+
+[0329] wherein the initiation of each individual user’s
+wash sequence is activated in accordance with when
+the individual user inserts their hands within the elon-
+gated cavity.
+
+[0330] A005. A smart handwashing device comprising:
+
+[0331] a handwashing cavity large enough to allow
+freedom of hand movement and the rubbing of both
+hands together within it;
+
+[0332] adispenser with parallel thin, elongated slots, for
+distributing water and soap where pressurised water is
+teleased as a water blade for shearing off debris and
+rinsing, are in communication with a CPU;
+
+[0333] sensors which are capable of determining the
+real time location of the hands within the cavity,
+

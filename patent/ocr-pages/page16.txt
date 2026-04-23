@@ -1,0 +1,146 @@
+US 2024/0026663 Al
+
+HANDWASHING APPARATUS
+
+CROSS-REFERENCE TO RELATED
+APPLICATIONS
+
+[0001] This Non-Provisional US patent application claims
+the benefit of and priority to PCT Application Serial No.
+PCT/GB2021/052627, filed Oct. 11, 2021, entitled “Hand-
+washing Apparatus,” which claims the benefit of and priority
+to United Kingdom Patent Application Serial No. 2016082.
+6, filed Oct. 9, 2020, entitled “Handwashing Apparatus,” the
+entire contents of both applications of which are hereby
+incorporated herein by reference.
+
+BACKGROUND
+
+[0002] The present specification relates to handwashing
+apparatus, particularly apparatus for washing and cleaning a
+user’s hands.
+
+[0003] A traditional tap design requires a user to turn or
+manipulate the tap or other control surface to start and stop
+the flow of water. The tap or control surface may be dirty or
+contaminated, which negates the hand washing just under-
+taken.
+
+[0004] To reduce cross-contamination, automatic faucets
+and automatic soap dispensers have been widely introduced.
+With or without automatic dispensers, the use of a faucet and
+sink for washing hands with soap and water is inherently
+problematic. Hand washing is still usually poorly performed
+resulting in inadequate removal of harmful pathogens from
+the hands’ surface and the associated health problems that
+cause unnecessary increase in sickness related absences,
+hospitalisations and deaths.
+
+[0005] One reason for the poor efficiency of washing
+hands when using a sink and faucet, is the very specific and
+multi-stage nature of recommended hand washing guide-
+lines, which are often incorrectly followed. The CDC, FDA
+and WHO all promote the same guidelines, recommending
+‘washing hands with plain soap and water’ as ‘the best way
+to prevent the spread of infections and decrease the risk of
+getting sick’. Their recommended steps involve a set
+sequence of wetting the hands with water, soap application,
+rubbing hands together sufficiently, rinsing off with water,
+and drying the hands.
+
+[0006] A major challenge when using a sink and faucet, in
+view of the variability of human behaviour, is the lack of
+consistency in the performance of these steps, with the
+majority of people adopting ineffective hand washing habits
+and performing hand washing inadequately.
+
+[0007] There are numerous ways in which people do not
+wash their hands correctly when using a faucet and sink,
+with people often unaware that they are not washing their
+hands correctly.
+
+[0008] The soap application stage is often missed out
+altogether. Globally, studies have shown that only 19% of
+people use soap after defecating: (https://www.wateraid.org/
+awarticles/4-out-of-5-people-worldwide-do-not-wash-their-
+hands-after-going-to-the-toilet).
+
+[0009] When soap is used, the pre-soap wetting stage is
+often missed out. This makes the soap harder to spread over
+the surface of the hands and harder to lather (to encourage
+rubbing). The tendency is then for the person to activate the
+faucet’s water release to help spread the soap across the
+hands. Since this action prematurely washes the soap off the
+
+Jan, 25, 2024
+
+hands it naturally prevents the effective performance of the
+hand rubbing process that is necessary to ensure the removal
+of harmful pathogens.
+
+[0010] Full hand coverage with soap is important to ensure
+effective handwashing is achieved. Soap molecules contain
+both hydrophobic ends (which attach to oils, pathogens and
+other debris) and hydrophilic ends (which attach to water).
+Due to its bonding with pathogens, the soap enables the
+pathogens to be rinsed off the hands with water during the
+subsequent rinsing stage.
+
+[0011] Even when soap is used to wash hands it is often
+used inefficiently so as not to cover the full hand surface, or
+not enough is applied to enable the effective removal of
+pathogens from the hands. Many automatic dispensers only
+release 0.4 ml of soap per activation (in an effort to reduce
+costs), but this is insufficient to ensure full effective hand
+coverage, and thus pathogen removal. Since automatic soap
+dispensers release a pre-set volume of soap onto a hand, and
+hand sizes vary greatly, a common uncertainty amongst
+people when washing hands is whether they have applied
+enough soap on their hands, particularly if they have large
+hands. Problematically, a typical user has no way of gauging
+whether a single release of soap is sufficient to fully cover
+and clean their hands effectively, given that the soap lands on
+a small region (typically the palm) of one of the hands. To
+compensate for this, people often activate an automatic soap
+dispenser multiple times, and in doing so waste excessive
+soap. People also often apply excessive amounts of soap
+when to the initial wetting stage has been omitted due to the
+increased difficulty in spreading soap without prior water
+application.
+
+[0012] Another problem with faucets explicitly relates to
+poor hand rubbing practices. Hand rubbing is an essential
+part of the handwashing process, and the longer the hands
+are rubbed together with soap on them, the greater the
+number of pathogens that are dislodged and able to be
+removed from the hands with the subsequent water appli-
+cation. Repeated studies have revealed that this stage is
+inadequately performed by most people.
+
+[0013] Part of the problem with faucets, with regards to
+effective handwashing, is the ability of a user to rapidly
+activate water release by simply placing a hand beneath a
+faucet, and since handwashing is performed multiple times
+a day there is a significant temptation for a user to activate
+the rinsing stage early and cut short both the spreading of
+soap across the hands and the rubbing of the hands together.
+[0014] There is nothing inherent within a faucet’s logic
+that ensures the correct hand washing sequence is consis-
+tently performed and in an effective manner. Whilst taps
+have been used for many centuries and are universally
+associated with washing hands, they have many inherent
+problems that negatively impact upon the quality of the hand
+wash performed.
+
+[0015] By virtue of their protrusion into the space above a
+sink, and the (physical) space they occupy, faucets physi-
+cally interrupt the free-flow of hand movement in the area
+above a sink, which disrupts the flow of the handwashing
+experience. Faucets not only pose a visual obstruction to the
+direct line of vision between a user and parts of their hands
+during the hand washing process, (particularly during the
+hand rinsing stage, and if the hands are rubbed together
+beneath the faucet) but also pose a visual obstruction and
+distraction to any information relating to hand washing that
+could be placed on the surface behind where the faucet is
+
